@@ -41,13 +41,24 @@ CONFIRM_RE = re.compile(r"confirmer.*enregistrement|confirm save|remplacer|repla
 PREVIEW_RE = re.compile(r"about:blank", re.I)
 
 
-def set_clipboard(text: str) -> None:
-    """Place 'text' dans le presse-papiers (robuste, independant du clavier AZERTY)."""
+def set_clipboard(text: str) -> bool:
+    """Place 'text' dans le presse-papiers (robuste, independant du clavier AZERTY).
+
+    Retente quelques fois si le presse-papiers est momentanement verrouille par
+    un autre processus, et NE LEVE PAS d'exception (pour ne pas tuer un gros lot).
+    """
     safe = text.replace("'", "''")
-    subprocess.run(
-        ["powershell", "-NoProfile", "-Command", f"Set-Clipboard -Value '{safe}'"],
-        check=True,
-    )
+    for _ in range(3):
+        try:
+            subprocess.run(
+                ["powershell", "-NoProfile", "-Command", f"Set-Clipboard -Value '{safe}'"],
+                check=True, capture_output=True, timeout=15,
+            )
+            return True
+        except Exception:
+            time.sleep(0.5)
+    print("  [warn] presse-papiers indisponible (reessais epuises).", file=sys.stderr)
+    return False
 
 
 def pdf_is_valid_page(path: Path, min_dim: int, min_tiles: int) -> bool:

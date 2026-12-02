@@ -215,6 +215,7 @@ def main(argv: list[str] | None = None) -> int:
 
     manifest = []
     t0 = time.time()
+    empty_streak = 0
     try:
         for n, e in enumerate(eds, 1):
             date, url = e["date"], e["url"]
@@ -224,12 +225,32 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"[{n}/{len(eds)}] {date} : deja fait, saute.")
                 continue
             print(f"\n[{n}/{len(eds)}] === {date} ===")
-            navigate_to(url, cfg)
-            count, failed = capture_edition(out_dir, cfg)
-            if not failed:
-                done.write_text(f"{count} pages\n", encoding="utf-8")
-            manifest.append({"date": date, "pages": count, "failed": failed})
-            print(f"   -> {date} : {count} pages" + (f", ECHECS {failed}" if failed else ""))
+            try:
+                navigate_to(url, cfg)
+                count, failed = capture_edition(out_dir, cfg)
+            except KeyboardInterrupt:
+                raise
+            except Exception as exc:  # une edition qui plante ne doit PAS tuer le lot
+                C.close_stray_windows()
+                print(f"   [ERREUR] {date}: {exc!r} -> on passe a la suivante.")
+                manifest.append({"date": date, "pages": 0, "failed": ["exception"]})
+                count = 0
+            else:
+                if not failed:
+                    done.write_text(f"{count} pages\n", encoding="utf-8")
+                manifest.append({"date": date, "pages": count, "failed": failed})
+                print(f"   -> {date} : {count} pages"
+                      + (f", ECHECS {failed}" if failed else ""))
+            # garde-fou : 2 editions de suite SANS page = probleme systemique -> stop
+            if count == 0:
+                empty_streak += 1
+                if empty_streak >= 2:
+                    print("\n[STOP] 2 editions de suite sans aucune page capturee.\n"
+                          "       Verifie que Chrome est connecte a Paris-Turf et au\n"
+                          "       premier plan, puis relance avec --skip-existing.")
+                    break
+            else:
+                empty_streak = 0
     except KeyboardInterrupt:
         print("\n\nInterrompu (Ctrl+C). Pour REPRENDRE la ou tu en etais, relance "
               "la meme commande avec --skip-existing.")
