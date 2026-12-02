@@ -167,9 +167,19 @@ def extract_image(path: Path) -> PageResult:
     )
 
 
-def collect_inputs(in_dir: Path) -> list[Path]:
-    files = [p for p in sorted(in_dir.iterdir()) if p.is_file()]
-    return [p for p in files if p.suffix.lower() in (PDF_EXTS | IMAGE_EXTS)]
+def _natural_key(name: str):
+    # tri "naturel" : p2 avant p10, et "(1)","(2)"... dans l'ordre
+    return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", name)]
+
+
+def collect_inputs(in_dir: Path, order: str = "mtime") -> list[Path]:
+    files = [p for p in in_dir.iterdir()
+             if p.is_file() and p.suffix.lower() in (PDF_EXTS | IMAGE_EXTS)]
+    if order == "name":
+        files.sort(key=lambda p: _natural_key(p.name))
+    else:  # "mtime" : ordre d'enregistrement = ordre des pages imprimees
+        files.sort(key=lambda p: (p.stat().st_mtime, _natural_key(p.name)))
+    return files
 
 
 # --------------------------------------------------------------------------- #
@@ -232,13 +242,16 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--ocr", action="store_true",
                     help="Forcer l'OCR (PDF scanne / pages en image).")
     ap.add_argument("--out", default=None, help="Dossier de sortie (defaut out/paristurf).")
+    ap.add_argument("--order", choices=["mtime", "name"], default="mtime",
+                    help="Ordre d'assemblage : mtime = ordre d'enregistrement (defaut), "
+                         "name = ordre alphabetique/naturel des noms de fichiers.")
     args = ap.parse_args(argv)
 
     in_dir = Path(args.in_dir)
     if not in_dir.is_dir():
         print(f"Dossier introuvable : {in_dir}", file=sys.stderr)
         return 1
-    inputs = collect_inputs(in_dir)
+    inputs = collect_inputs(in_dir, order=args.order)
     if not inputs:
         print(f"Aucun PDF/image dans {in_dir}.", file=sys.stderr)
         return 1

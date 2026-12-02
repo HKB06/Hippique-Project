@@ -20,6 +20,7 @@ out/
 
 # Contenu Paris-Turf fourni par l'abonné (NE JAMAIS committer : contenu payant)
 inbox/
+*.pdf
 
 # OS / IDE
 .DS_Store

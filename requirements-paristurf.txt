@@ -1,10 +1,16 @@
-# Dependances de l'outil d'extraction Paris-Turf (edition numerique de l'abonne).
+# Dependances de l'outil Paris-Turf (edition numerique de l'abonne) :
+# capture automatique (impression navigateur) + extraction JSON/Word + OCR.
 # A installer separement : pip install -r requirements-paristurf.txt
 # (volontairement hors requirements.txt pour ne pas alourdir l'app en ligne)
 
-PyMuPDF>=1.24        # extraction du texte des PDF (et rendu des pages pour OCR)
+# --- Capture automatique (Windows) : rejoue Ctrl+P / Enregistrer / page suivante ---
+pyautogui>=0.9.54    # pilotage clavier/souris (tire aussi pygetwindow, pyperclip...)
+pygetwindow>=0.0.9   # detection des fenetres (apercu, 'Enregistrer sous', confirmation)
+
+# --- Extraction PDF -> JSON + Word ---
+PyMuPDF>=1.24        # lecture du texte des PDF, rendu des pages, comparaison d'images
 python-docx>=1.1     # generation du livrable Word (.docx)
 
-# OCR optionnel : necessaire UNIQUEMENT si tes pages sont des images ou des PDF
-# scannes (sans couche texte). Pip-only, aucun binaire systeme a installer.
+# --- OCR : UNIQUEMENT si tes pages sont des images / PDF scannes (sans couche texte).
+# Pip-only, aucun binaire systeme a installer. ---
 rapidocr-onnxruntime>=1.3
