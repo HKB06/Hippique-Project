@@ -195,8 +195,9 @@ grâce au marqueur `.done` déposé dans chaque dossier terminé.
 # 1) TEST sur les 2 éditions les plus récentes (valide la navigation + capture)
 .\.venv\Scripts\python.exe paristurf_batch.py --limit 2
 
-# 2) Tout l'historique depuis le 1er septembre, en sautant ce qui est déjà fait
-.\.venv\Scripts\python.exe paristurf_batch.py --from 2026-09-01 --skip-existing
+# 2) Tout l'historique depuis le 1er septembre, en sautant ce qui est déjà fait.
+#    --no-failsafe = run SANS surveillance (un frôlement de souris ne tue plus le batch)
+.\.venv\Scripts\python.exe paristurf_batch.py --from 2026-09-01 --skip-existing --no-failsafe
 
 # 3) Une plage précise / écran différent
 .\.venv\Scripts\python.exe paristurf_batch.py --from 2026-11-01 --to 2026-11-29 --next-xy 1858 600
@@ -206,6 +207,12 @@ grâce au marqueur `.done` déposé dans chaque dossier terminé.
 > PC pendant l'exécution** (il pilote clavier/souris). Compte ~3–4 min par
 > édition ; ~90 éditions ≈ plusieurs heures → prévois de le lancer quand tu n'as
 > pas besoin de la machine, par tranches (`--from`/`--to`) si besoin.
+>
+> **Run sans surveillance** : ajoute `--no-failsafe`. Par défaut, pyautogui
+> stoppe tout si la souris touche un coin de l'écran (pratique pour un test, mais
+> fatal pour un long lot où la souris peut bouger). Avec `--no-failsafe`, ce
+> garde-fou est **désactivé** ; l'**arrêt** se fait alors par **Ctrl+C** dans le
+> terminal (la reprise se fait en relançant la commande avec `--skip-existing`).
 
 **Mettre à jour la liste des éditions** : `editions_paristurf.json` est fourni et
 couvre déjà plusieurs mois. Pour ajouter une édition récente, copie l'URL du

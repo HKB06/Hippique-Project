@@ -156,6 +156,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--first-xy", nargs=2, type=int, default=None,
                     help="(optionnel) coordonnees du bouton 'Premiere page'.")
     ap.add_argument("--yes", action="store_true", help="Pas de confirmation.")
+    ap.add_argument("--no-failsafe", action="store_true",
+                    help="Desactive l'arret d'urgence 'souris dans un coin' (pyautogui). "
+                         "RECOMMANDE pour un gros lot sans surveillance : un frolement "
+                         "de souris ne tuera plus le batch. Arret = Ctrl+C dans ce terminal.")
     args = ap.parse_args(argv)
 
     try:
@@ -163,7 +167,7 @@ def main(argv: list[str] | None = None) -> int:
     except ImportError:
         print("pyautogui manquant : pip install pyautogui", file=sys.stderr)
         return 1
-    pyautogui.FAILSAFE = True
+    pyautogui.FAILSAFE = not args.no_failsafe
     pyautogui.PAUSE = 0.25
 
     cfg = Cfg()
@@ -192,7 +196,10 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Editions a capturer : {len(eds)}  ({eds[-1]['date']} -> {eds[0]['date']})")
     print(f"Destination         : {inbox}\\<date>\\pNN.pdf")
     print("Rappel : Chrome connecte, maximise, impression = 'Fichier PDF'.")
-    print("STOP urgence : souris dans le COIN HAUT-GAUCHE.")
+    if args.no_failsafe:
+        print("STOP : Ctrl+C dans ce terminal  (garde-fou 'souris coin' DESACTIVE).")
+    else:
+        print("STOP urgence : souris dans le COIN HAUT-GAUCHE.")
     print("=" * 66)
     if not args.yes:
         if input("Lancer ? mets Chrome au premier plan puis O + Entree : ").strip().lower() \
@@ -208,20 +215,24 @@ def main(argv: list[str] | None = None) -> int:
 
     manifest = []
     t0 = time.time()
-    for n, e in enumerate(eds, 1):
-        date, url = e["date"], e["url"]
-        out_dir = inbox / date
-        done = out_dir / ".done"
-        if args.skip_existing and done.exists():
-            print(f"[{n}/{len(eds)}] {date} : deja fait, saute.")
-            continue
-        print(f"\n[{n}/{len(eds)}] === {date} ===")
-        navigate_to(url, cfg)
-        count, failed = capture_edition(out_dir, cfg)
-        if not failed:
-            done.write_text(f"{count} pages\n", encoding="utf-8")
-        manifest.append({"date": date, "pages": count, "failed": failed})
-        print(f"   -> {date} : {count} pages" + (f", ECHECS {failed}" if failed else ""))
+    try:
+        for n, e in enumerate(eds, 1):
+            date, url = e["date"], e["url"]
+            out_dir = inbox / date
+            done = out_dir / ".done"
+            if args.skip_existing and done.exists():
+                print(f"[{n}/{len(eds)}] {date} : deja fait, saute.")
+                continue
+            print(f"\n[{n}/{len(eds)}] === {date} ===")
+            navigate_to(url, cfg)
+            count, failed = capture_edition(out_dir, cfg)
+            if not failed:
+                done.write_text(f"{count} pages\n", encoding="utf-8")
+            manifest.append({"date": date, "pages": count, "failed": failed})
+            print(f"   -> {date} : {count} pages" + (f", ECHECS {failed}" if failed else ""))
+    except KeyboardInterrupt:
+        print("\n\nInterrompu (Ctrl+C). Pour REPRENDRE la ou tu en etais, relance "
+              "la meme commande avec --skip-existing.")
 
     dur = int(time.time() - t0)
     (inbox / "batch_manifest.json").write_text(
