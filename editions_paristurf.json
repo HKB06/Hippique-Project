@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/152f5aa5-a7f9-4285-a067-22fa6e0c0fa0",
+    "label": "Jeudi 3 décembre 2026"
+  },
+  {
+    "date": "2026-12-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e1dfcc89-feab-414c-b0c1-23d9f7d3f142",
+    "label": "Mercredi 2 décembre 2026"
+  },
+  {
+    "date": "2026-12-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9cb7c462-7147-40c9-ac95-f75154316d23",
+    "label": "Mardi 1 décembre 2026"
+  },
+  {
+    "date": "2026-11-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/997af91e-73f7-4ca6-9af8-baacee3eacee",
+    "label": "Lundi 30 novembre 2026"
+  },
+  {
     "date": "2026-11-29",
     "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/10092469-196c-4e53-a904-140bbf2a2cf8",
     "label": "Dimanche 29 novembre 2026"
@@ -583,5 +603,3195 @@
     "date": "2026-08-05",
     "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ad3f7e90-c759-4b08-8078-aae71d1015be",
     "label": "Mercredi 5 août 2026"
+  },
+  {
+    "date": "2026-08-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/89f9c70d-2d17-4737-9ba5-8e26caa2101e",
+    "label": "Mardi 4 août 2026"
+  },
+  {
+    "date": "2026-08-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cbadcd67-a9e7-4915-8391-efd70c8b3f86",
+    "label": "Lundi 3 août 2026"
+  },
+  {
+    "date": "2026-08-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c11bb35f-9698-4bb6-8375-2dea553d4093",
+    "label": "Dimanche 2 août 2026"
+  },
+  {
+    "date": "2026-08-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/655b232a-1860-4e29-a819-16ce1185d40c",
+    "label": "Samedi 1 août 2026"
+  },
+  {
+    "date": "2026-07-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/abe24b42-b298-4eed-9c8d-bd33efebebfb",
+    "label": "Vendredi 31 juillet 2026"
+  },
+  {
+    "date": "2026-07-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3ffba61b-d264-4b54-b78e-275c17df7044",
+    "label": "Jeudi 30 juillet 2026"
+  },
+  {
+    "date": "2026-07-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e59bb339-6433-425c-8bb1-9d8a24acc6b1",
+    "label": "Mercredi 29 juillet 2026"
+  },
+  {
+    "date": "2026-07-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9b7b9b65-c224-4b31-a386-90b551c645b0",
+    "label": "Mardi 28 juillet 2026"
+  },
+  {
+    "date": "2026-07-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/44917ecf-215f-49b8-8d10-8c8ff13b5a2d",
+    "label": "Lundi 27 juillet 2026"
+  },
+  {
+    "date": "2026-07-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b13c75a9-7a09-467b-95ec-066485ae1d55",
+    "label": "Dimanche 26 juillet 2026"
+  },
+  {
+    "date": "2026-07-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/256db3c8-bed3-4f45-8218-7d3cff3e12e3",
+    "label": "Samedi 25 juillet 2026"
+  },
+  {
+    "date": "2026-07-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6486d285-f653-4d0e-8f4f-a3f94bd152f8",
+    "label": "Vendredi 24 juillet 2026"
+  },
+  {
+    "date": "2026-07-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4576fe90-1f29-439d-91d9-70637532d8d2",
+    "label": "Jeudi 23 juillet 2026"
+  },
+  {
+    "date": "2026-07-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/73c27d20-be0e-4a55-adbc-d6d7da59f42b",
+    "label": "Mercredi 22 juillet 2026"
+  },
+  {
+    "date": "2026-07-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/97e1ea25-5a9e-4720-890b-dc32aa193b75",
+    "label": "Mardi 21 juillet 2026"
+  },
+  {
+    "date": "2026-07-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ce09f026-9d1c-4876-ac50-73200b013542",
+    "label": "Lundi 20 juillet 2026"
+  },
+  {
+    "date": "2026-07-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/611030fc-cbf1-4150-91af-20c2653e94e4",
+    "label": "Dimanche 19 juillet 2026"
+  },
+  {
+    "date": "2026-07-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4e1dc765-6151-467f-b819-900fe2a15b8a",
+    "label": "Samedi 18 juillet 2026"
+  },
+  {
+    "date": "2026-07-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ba70b509-4ef2-4840-b4d4-12e211acffe2",
+    "label": "Vendredi 17 juillet 2026"
+  },
+  {
+    "date": "2026-07-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1e0751cc-08d3-4b34-89dd-3436e4719eff",
+    "label": "Jeudi 16 juillet 2026"
+  },
+  {
+    "date": "2026-07-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f778f937-5655-4b8c-9bca-852368d4097b",
+    "label": "Mercredi 15 juillet 2026"
+  },
+  {
+    "date": "2026-07-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dcbdf36a-9208-40fb-b82b-734caa071203",
+    "label": "Mardi 14 juillet 2026"
+  },
+  {
+    "date": "2026-07-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/adfbd083-45cb-4786-82c1-2b83d346b32e",
+    "label": "Lundi 13 juillet 2026"
+  },
+  {
+    "date": "2026-07-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/00b5b3c1-4944-455f-accf-e0c01272aa47",
+    "label": "Dimanche 12 juillet 2026"
+  },
+  {
+    "date": "2026-07-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/197756a2-d8a9-4042-aa12-18423a27607d",
+    "label": "Samedi 11 juillet 2026"
+  },
+  {
+    "date": "2026-07-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/010e6c43-d556-4353-966e-b4b3af4863ce",
+    "label": "Vendredi 10 juillet 2026"
+  },
+  {
+    "date": "2026-07-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ea8013da-53fa-4b98-95de-30c14e35e85c",
+    "label": "Jeudi 9 juillet 2026"
+  },
+  {
+    "date": "2026-07-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0150fefa-d784-4c16-85b6-3c7f8cf44d2c",
+    "label": "Mercredi 8 juillet 2026"
+  },
+  {
+    "date": "2026-07-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b4081dd9-6bc5-415e-9ea9-340980c11a7e",
+    "label": "Mardi 7 juillet 2026"
+  },
+  {
+    "date": "2026-07-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bcb89403-9140-4b12-9649-75ad198620b0",
+    "label": "Lundi 6 juillet 2026"
+  },
+  {
+    "date": "2026-07-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1c81cb72-c82c-45af-95e3-32bfa13032c4",
+    "label": "Dimanche 5 juillet 2026"
+  },
+  {
+    "date": "2026-07-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8ffb2672-7228-49af-95dc-f689f4b93217",
+    "label": "Samedi 4 juillet 2026"
+  },
+  {
+    "date": "2026-07-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6913c9ad-498c-435f-a1ea-632dcd68157f",
+    "label": "Vendredi 3 juillet 2026"
+  },
+  {
+    "date": "2026-07-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/856dcc9d-3811-474c-857a-291ab42ee570",
+    "label": "Jeudi 2 juillet 2026"
+  },
+  {
+    "date": "2026-07-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c6804ff1-f4a1-4463-8e7a-d06feb9dd7f8",
+    "label": "Mercredi 1 juillet 2026"
+  },
+  {
+    "date": "2026-06-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/91fe6263-9691-4ec8-a518-7e002179e389",
+    "label": "Mardi 30 juin 2026"
+  },
+  {
+    "date": "2026-06-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1bfeee8b-82cf-4710-a509-d82b4209b40b",
+    "label": "Lundi 29 juin 2026"
+  },
+  {
+    "date": "2026-06-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0b2ac3c4-ba4a-43b8-bc87-ba821cee995f",
+    "label": "Dimanche 28 juin 2026"
+  },
+  {
+    "date": "2026-06-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/22bd34fe-1d39-46bd-8371-72caa69ebe8c",
+    "label": "Samedi 27 juin 2026"
+  },
+  {
+    "date": "2026-06-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/48e76ac8-f392-4984-b165-542726cb7fca",
+    "label": "Vendredi 26 juin 2026"
+  },
+  {
+    "date": "2026-06-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bb3df4d2-e8ea-48e8-bcac-f8534d19bb62",
+    "label": "Jeudi 25 juin 2026"
+  },
+  {
+    "date": "2026-06-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5601e649-1eb1-4c57-bdb8-a3e82563d378",
+    "label": "Mercredi 24 juin 2026"
+  },
+  {
+    "date": "2026-06-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/03e65fd5-73a4-4efd-b212-8963b16eed87",
+    "label": "Mardi 23 juin 2026"
+  },
+  {
+    "date": "2026-06-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ea240e61-869f-4b35-b636-258ccbb5ca30",
+    "label": "Lundi 22 juin 2026"
+  },
+  {
+    "date": "2026-06-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b8ba5a6b-e9b5-435f-af8c-f839eb3e38cb",
+    "label": "Dimanche 21 juin 2026"
+  },
+  {
+    "date": "2026-06-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f57d20df-e132-4dd6-8290-a01fe835d48a",
+    "label": "Samedi 20 juin 2026"
+  },
+  {
+    "date": "2026-06-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/331cb37b-2bf9-4d6d-b53c-ae244a872950",
+    "label": "Vendredi 19 juin 2026"
+  },
+  {
+    "date": "2026-06-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/65cd91be-8bb8-463d-a805-f9f1b13fc62f",
+    "label": "Jeudi 18 juin 2026"
+  },
+  {
+    "date": "2026-06-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/388e3013-ead3-495f-b8a8-8a1235716c17",
+    "label": "Mercredi 17 juin 2026"
+  },
+  {
+    "date": "2026-06-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/69450e76-f608-4f9e-9553-ea3833e712b0",
+    "label": "Mardi 16 juin 2026"
+  },
+  {
+    "date": "2026-06-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4ef53839-d68d-4c6a-bb25-47455344ac98",
+    "label": "Lundi 15 juin 2026"
+  },
+  {
+    "date": "2026-06-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/481e0d2b-f49f-4508-a570-b200b53dea46",
+    "label": "Dimanche 14 juin 2026"
+  },
+  {
+    "date": "2026-06-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2fe27c9c-1fd6-47f5-afe1-a6c8e6e3f924",
+    "label": "Samedi 13 juin 2026"
+  },
+  {
+    "date": "2026-06-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3392ec39-2048-491d-8c53-e4a2310b7d38",
+    "label": "Vendredi 12 juin 2026"
+  },
+  {
+    "date": "2026-06-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4389df05-f670-4556-8ce6-b2dbb6cd2068",
+    "label": "Jeudi 11 juin 2026"
+  },
+  {
+    "date": "2026-06-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/66b01ecc-57d0-445d-88c1-224393540c76",
+    "label": "Mercredi 10 juin 2026"
+  },
+  {
+    "date": "2026-06-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ffcca34b-562b-46cd-bcc6-10d044d50a72",
+    "label": "Mardi 9 juin 2026"
+  },
+  {
+    "date": "2026-06-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/093317b2-bef8-4789-94ec-811943952565",
+    "label": "Lundi 8 juin 2026"
+  },
+  {
+    "date": "2026-06-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0ca62bbf-0814-4877-89bf-051f66179ee7",
+    "label": "Dimanche 7 juin 2026"
+  },
+  {
+    "date": "2026-06-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/36904f2d-7031-4aca-b3f3-d14f83bd4ffe",
+    "label": "Samedi 6 juin 2026"
+  },
+  {
+    "date": "2026-06-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7bf14295-a788-4a0d-bd41-48a8f7189844",
+    "label": "Vendredi 5 juin 2026"
+  },
+  {
+    "date": "2026-06-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d11132a5-cd57-43d6-b284-023d998cb50f",
+    "label": "Jeudi 4 juin 2026"
+  },
+  {
+    "date": "2026-06-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fc5b094a-f117-4010-805a-2d05a59c0b5c",
+    "label": "Mercredi 3 juin 2026"
+  },
+  {
+    "date": "2026-06-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8a6de0b4-440c-4e2a-99a3-08087d6f64a9",
+    "label": "Mardi 2 juin 2026"
+  },
+  {
+    "date": "2026-06-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b9b8065c-9371-4c1f-9f0f-525c880c1182",
+    "label": "Lundi 1 juin 2026"
+  },
+  {
+    "date": "2026-05-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bfc6ea95-2b6c-4cc2-bf1b-e0d232ca7589",
+    "label": "Dimanche 31 mai 2026"
+  },
+  {
+    "date": "2026-05-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/369bcad3-ef6e-4836-9060-971c10c83679",
+    "label": "Samedi 30 mai 2026"
+  },
+  {
+    "date": "2026-05-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7aec864e-53b0-4264-a7f2-68278a3edc71",
+    "label": "Vendredi 29 mai 2026"
+  },
+  {
+    "date": "2026-05-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/127e61c5-a766-4131-a7ec-e05c35717b99",
+    "label": "Jeudi 28 mai 2026"
+  },
+  {
+    "date": "2026-05-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/86a657aa-c53a-45e1-961b-95efeaee5a14",
+    "label": "Mercredi 27 mai 2026"
+  },
+  {
+    "date": "2026-05-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1cf5288b-3c2e-4b59-89b9-bfdb45cc973e",
+    "label": "Mardi 26 mai 2026"
+  },
+  {
+    "date": "2026-05-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/27d35b7e-d560-4e10-b892-f468c874de07",
+    "label": "Lundi 25 mai 2026"
+  },
+  {
+    "date": "2026-05-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4a301711-9c34-4280-af6d-7aba0dba13f8",
+    "label": "Dimanche 24 mai 2026"
+  },
+  {
+    "date": "2026-05-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c3a17ae5-132b-49bc-a451-7efb94c32e65",
+    "label": "Samedi 23 mai 2026"
+  },
+  {
+    "date": "2026-05-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ca7389b6-fcad-4fde-a4cf-16f9d130240c",
+    "label": "Vendredi 22 mai 2026"
+  },
+  {
+    "date": "2026-05-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2089788d-6eb6-41ea-be4d-20aa40e5dad7",
+    "label": "Jeudi 21 mai 2026"
+  },
+  {
+    "date": "2026-05-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8d696636-b7ac-4dc9-90d5-bbc3bbcca446",
+    "label": "Mercredi 20 mai 2026"
+  },
+  {
+    "date": "2026-05-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cda8e3d3-8226-4e53-9971-c36b55e8219f",
+    "label": "Mardi 19 mai 2026"
+  },
+  {
+    "date": "2026-05-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8deedafc-e1a9-48ef-80c0-df9a63299f7f",
+    "label": "Lundi 18 mai 2026"
+  },
+  {
+    "date": "2026-05-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9a6d5cb8-742e-43ff-b3d8-e2319b58941b",
+    "label": "Dimanche 17 mai 2026"
+  },
+  {
+    "date": "2026-05-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/08640a4f-4481-4d0f-b4e0-2c9d017f277b",
+    "label": "Samedi 16 mai 2026"
+  },
+  {
+    "date": "2026-05-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fe2bea74-88c0-4622-a770-386efc58be10",
+    "label": "Vendredi 15 mai 2026"
+  },
+  {
+    "date": "2026-05-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cb428768-64df-46e9-b359-ec1f74d4f535",
+    "label": "Jeudi 14 mai 2026"
+  },
+  {
+    "date": "2026-05-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/43875762-8eda-4958-b7e9-15b551dad484",
+    "label": "Mercredi 13 mai 2026"
+  },
+  {
+    "date": "2026-05-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/04836dab-a942-4871-a357-9c3a85b15c62",
+    "label": "Mardi 12 mai 2026"
+  },
+  {
+    "date": "2026-05-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7994c0cd-7996-4753-98a9-134c380c229e",
+    "label": "Lundi 11 mai 2026"
+  },
+  {
+    "date": "2026-05-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3270605d-aade-4244-89b0-fd6e15cba17f",
+    "label": "Dimanche 10 mai 2026"
+  },
+  {
+    "date": "2026-05-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/03887da1-79f9-4dfe-a74c-12d01059d560",
+    "label": "Samedi 9 mai 2026"
+  },
+  {
+    "date": "2026-05-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2ff2f320-9047-49bb-8cf3-18d28e3d33cd",
+    "label": "Vendredi 8 mai 2026"
+  },
+  {
+    "date": "2026-05-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b59a9b14-2420-4434-9be7-92d09a02a61d",
+    "label": "Jeudi 7 mai 2026"
+  },
+  {
+    "date": "2026-05-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ff183d63-95fa-4912-b94d-866401ba4a94",
+    "label": "Mercredi 6 mai 2026"
+  },
+  {
+    "date": "2026-05-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a53868ec-cf10-4175-a4ac-ba0b145a7ded",
+    "label": "Mardi 5 mai 2026"
+  },
+  {
+    "date": "2026-05-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fe77bbff-55b8-482a-a0ab-1c27f7e8bacd",
+    "label": "Lundi 4 mai 2026"
+  },
+  {
+    "date": "2026-05-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f2ef68ca-8891-4392-969b-2e99bea0e2cf",
+    "label": "Dimanche 3 mai 2026"
+  },
+  {
+    "date": "2026-05-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d5efc44e-a4fb-4b3a-97d9-d65ce6b8cd36",
+    "label": "Samedi 2 mai 2026"
+  },
+  {
+    "date": "2026-04-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f33797a2-bd41-4fe3-bc95-bb0ae61874ee",
+    "label": "Jeudi 30 avril 2026"
+  },
+  {
+    "date": "2026-04-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f91db196-27f2-4a7a-8ecd-b54f75136def",
+    "label": "Mercredi 29 avril 2026"
+  },
+  {
+    "date": "2026-04-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ee62fe70-8d32-4b4c-b68e-6e76d1006b35",
+    "label": "Mardi 28 avril 2026"
+  },
+  {
+    "date": "2026-04-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b1fa2215-9908-42c9-9f74-de95fb53b44f",
+    "label": "Lundi 27 avril 2026"
+  },
+  {
+    "date": "2026-04-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/889893aa-985d-47f4-bb3e-1547f1e17265",
+    "label": "Dimanche 26 avril 2026"
+  },
+  {
+    "date": "2026-04-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4519bb4d-1854-4680-85d6-9a04f2dbf892",
+    "label": "Samedi 25 avril 2026"
+  },
+  {
+    "date": "2026-04-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6cfe580b-eb4b-4e97-a1b5-fcd79581b645",
+    "label": "Vendredi 24 avril 2026"
+  },
+  {
+    "date": "2026-04-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6db87aee-555b-42fc-9614-19704b134c80",
+    "label": "Jeudi 23 avril 2026"
+  },
+  {
+    "date": "2026-04-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ac872b4d-8d31-445d-b8a5-68090ccd8cba",
+    "label": "Mercredi 22 avril 2026"
+  },
+  {
+    "date": "2026-04-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b86adc8c-aa2f-409e-9d9f-d35972451aad",
+    "label": "Mardi 21 avril 2026"
+  },
+  {
+    "date": "2026-04-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8a0bba17-f0e3-45bd-b3d1-dde1bcdacc6f",
+    "label": "Lundi 20 avril 2026"
+  },
+  {
+    "date": "2026-04-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cc4d1a98-5569-4612-b6f8-1b7cf9bdadc6",
+    "label": "Dimanche 19 avril 2026"
+  },
+  {
+    "date": "2026-04-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0bb1345e-b86e-414d-a18e-0ca2441d43de",
+    "label": "Samedi 18 avril 2026"
+  },
+  {
+    "date": "2026-04-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7aaac681-b3d7-4ab5-b91a-934552b49a91",
+    "label": "Vendredi 17 avril 2026"
+  },
+  {
+    "date": "2026-04-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/299e37c4-2a62-4bc5-8e33-609cc6118708",
+    "label": "Jeudi 16 avril 2026"
+  },
+  {
+    "date": "2026-04-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7da5dff7-adc0-4b3b-a897-f4b2366d58c3",
+    "label": "Mercredi 15 avril 2026"
+  },
+  {
+    "date": "2026-04-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/97838c00-e472-4266-b3c5-a0327658373f",
+    "label": "Mardi 14 avril 2026"
+  },
+  {
+    "date": "2026-04-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/92528141-23a6-48c4-b661-aa5f9e05c1b9",
+    "label": "Lundi 13 avril 2026"
+  },
+  {
+    "date": "2026-04-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a5ffacf9-d3f7-4cfc-927e-a6a4c70e9de0",
+    "label": "Dimanche 12 avril 2026"
+  },
+  {
+    "date": "2026-04-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/043d5e7d-96c2-4219-b7b1-c24bbd3aca7a",
+    "label": "Samedi 11 avril 2026"
+  },
+  {
+    "date": "2026-04-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6166ee33-36c6-4b60-8872-8f0090db3b87",
+    "label": "Vendredi 10 avril 2026"
+  },
+  {
+    "date": "2026-04-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/378c4fda-f88b-48b3-aa98-0b37eaf1723e",
+    "label": "Jeudi 9 avril 2026"
+  },
+  {
+    "date": "2026-04-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/196225a8-b105-49b3-8ee6-b1d78c396006",
+    "label": "Mercredi 8 avril 2026"
+  },
+  {
+    "date": "2026-04-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/796d35d5-9c82-4023-b016-a2f263cf9e91",
+    "label": "Mardi 7 avril 2026"
+  },
+  {
+    "date": "2026-04-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7a856f50-60a6-4d53-9dd5-4af141e6dd75",
+    "label": "Lundi 6 avril 2026"
+  },
+  {
+    "date": "2026-04-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/58ee9834-60d1-44e0-8ddc-7d72f704f906",
+    "label": "Dimanche 5 avril 2026"
+  },
+  {
+    "date": "2026-04-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8530b210-a88b-46d2-9f63-5e9bcd58676d",
+    "label": "Samedi 4 avril 2026"
+  },
+  {
+    "date": "2026-04-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/47d54cb7-66d0-41f7-8f09-96bfb62cdaa4",
+    "label": "Vendredi 3 avril 2026"
+  },
+  {
+    "date": "2026-04-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6bcd005d-de15-41a3-b1ca-ab0d21126d67",
+    "label": "Jeudi 2 avril 2026"
+  },
+  {
+    "date": "2026-04-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/909ce8ca-f4ed-4e58-a09f-9134834a52d4",
+    "label": "Mercredi 1 avril 2026"
+  },
+  {
+    "date": "2026-03-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/04ca3262-8baf-41c8-b538-7d58db42fa9f",
+    "label": "Mardi 31 mars 2026"
+  },
+  {
+    "date": "2026-03-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/138216fc-c6d9-4036-9f54-533af3cfd6fc",
+    "label": "Lundi 30 mars 2026"
+  },
+  {
+    "date": "2026-03-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3efc1caf-1911-43f7-bf5a-2cf5fe8ded6f",
+    "label": "Dimanche 29 mars 2026"
+  },
+  {
+    "date": "2026-03-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/effcf5b5-2d6b-4d7d-9852-a5a7332da5cb",
+    "label": "Samedi 28 mars 2026"
+  },
+  {
+    "date": "2026-03-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5c489885-f90c-4d1e-a9d8-8298a49c3610",
+    "label": "Vendredi 27 mars 2026"
+  },
+  {
+    "date": "2026-03-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c85db76e-bce9-4843-abd6-6904b8d9b545",
+    "label": "Jeudi 26 mars 2026"
+  },
+  {
+    "date": "2026-03-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d807b072-9d6d-4688-9226-f29c7f40b89f",
+    "label": "Mercredi 25 mars 2026"
+  },
+  {
+    "date": "2026-03-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c0902ef4-75cb-411d-8996-54c6bb47cc75",
+    "label": "Mardi 24 mars 2026"
+  },
+  {
+    "date": "2026-03-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5ea669e3-7dcf-48ff-943d-634366fcdc66",
+    "label": "Lundi 23 mars 2026"
+  },
+  {
+    "date": "2026-03-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b9c550ce-9ec8-49c4-8598-6520be7f7a2f",
+    "label": "Dimanche 22 mars 2026"
+  },
+  {
+    "date": "2026-03-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4b1c153f-4e79-408d-bf54-ff1622ed7191",
+    "label": "Samedi 21 mars 2026"
+  },
+  {
+    "date": "2026-03-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/54a27f24-9700-4a50-92c1-2f81342616db",
+    "label": "Vendredi 20 mars 2026"
+  },
+  {
+    "date": "2026-03-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fe82c793-9bff-4130-95c3-cd88bca72394",
+    "label": "Jeudi 19 mars 2026"
+  },
+  {
+    "date": "2026-03-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f1d32339-897b-46a8-8647-20a74cf940d9",
+    "label": "Mercredi 18 mars 2026"
+  },
+  {
+    "date": "2026-03-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a3de7303-4a02-43d1-b530-05ea0103cc12",
+    "label": "Mardi 17 mars 2026"
+  },
+  {
+    "date": "2026-03-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5734de71-31c0-4b2f-9d89-e8e4daeda649",
+    "label": "Lundi 16 mars 2026"
+  },
+  {
+    "date": "2026-03-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ccc0966f-133e-4ade-ac85-d187b040b83a",
+    "label": "Dimanche 15 mars 2026"
+  },
+  {
+    "date": "2026-03-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/55f39788-5d17-46d3-8188-772f1094b108",
+    "label": "Samedi 14 mars 2026"
+  },
+  {
+    "date": "2026-03-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fad4c8b8-9cb9-472a-a048-c4b0e72bf29f",
+    "label": "Vendredi 13 mars 2026"
+  },
+  {
+    "date": "2026-03-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9561058e-5d8d-427d-859d-931fdfbfb9c2",
+    "label": "Jeudi 12 mars 2026"
+  },
+  {
+    "date": "2026-03-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5e89ec4d-8a42-4691-9553-d864f5f3aad2",
+    "label": "Mercredi 11 mars 2026"
+  },
+  {
+    "date": "2026-03-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/60b16c52-f190-4324-9dd9-6a797ca2b3b1",
+    "label": "Mardi 10 mars 2026"
+  },
+  {
+    "date": "2026-03-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/927813c7-4a6e-4930-9838-68f352080a9e",
+    "label": "Lundi 9 mars 2026"
+  },
+  {
+    "date": "2026-03-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/90082a20-8747-40a4-8980-9fbdcb45f499",
+    "label": "Dimanche 8 mars 2026"
+  },
+  {
+    "date": "2026-03-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/33c475a6-e477-459f-8f81-d2d79b8a6592",
+    "label": "Samedi 7 mars 2026"
+  },
+  {
+    "date": "2026-03-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4642ede1-b8b2-49b1-a7ee-de72cef3fb2b",
+    "label": "Vendredi 6 mars 2026"
+  },
+  {
+    "date": "2026-03-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6ff8cd5a-aee9-4962-ac1e-94e36ce570b7",
+    "label": "Jeudi 5 mars 2026"
+  },
+  {
+    "date": "2026-03-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ae1a5d7e-fbf3-4ab8-92e7-55afdea92081",
+    "label": "Mercredi 4 mars 2026"
+  },
+  {
+    "date": "2026-03-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/154b8b48-41a5-40a4-a3a6-6db3825cbca3",
+    "label": "Mardi 3 mars 2026"
+  },
+  {
+    "date": "2026-03-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9727b8b0-5404-4fd2-8a01-4628bef652cc",
+    "label": "Lundi 2 mars 2026"
+  },
+  {
+    "date": "2026-03-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e4ecf1fe-8c99-483d-b228-db5a97741118",
+    "label": "Dimanche 1 mars 2026"
+  },
+  {
+    "date": "2026-02-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0c0f03ba-5110-4bdb-8cf0-a99a9b9acaef",
+    "label": "Samedi 28 février 2026"
+  },
+  {
+    "date": "2026-02-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8a88df81-ed8f-49e0-ba27-2b2f99ba6e5d",
+    "label": "Vendredi 27 février 2026"
+  },
+  {
+    "date": "2026-02-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c1b20800-a4c8-474f-804c-6312d874447d",
+    "label": "Jeudi 26 février 2026"
+  },
+  {
+    "date": "2026-02-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/01d006d1-9241-49c6-9e98-49bfb95fcf3b",
+    "label": "Mercredi 25 février 2026"
+  },
+  {
+    "date": "2026-02-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/714e63b2-54d8-4ae8-bfe3-b262d4dd3b52",
+    "label": "Mardi 24 février 2026"
+  },
+  {
+    "date": "2026-02-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2618d09f-5681-4eb5-93c3-ee76870ab1dc",
+    "label": "Lundi 23 février 2026"
+  },
+  {
+    "date": "2026-02-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b0add140-3db7-46cc-b573-464cfc11c5c3",
+    "label": "Dimanche 22 février 2026"
+  },
+  {
+    "date": "2026-02-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5ef7d524-5082-424a-9f86-204e8c666064",
+    "label": "Samedi 21 février 2026"
+  },
+  {
+    "date": "2026-02-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/05f2a0d3-75a1-41b7-9c4e-43172d071cb0",
+    "label": "Vendredi 20 février 2026"
+  },
+  {
+    "date": "2026-02-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c34f216a-1383-4c5b-8079-d9a38d9e7571",
+    "label": "Jeudi 19 février 2026"
+  },
+  {
+    "date": "2026-02-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b059bbc9-391b-4fa1-83ec-cec27c32818f",
+    "label": "Mercredi 18 février 2026"
+  },
+  {
+    "date": "2026-02-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/21e23f4d-7fb0-4ecc-97e2-17c62eee7970",
+    "label": "Mardi 17 février 2026"
+  },
+  {
+    "date": "2026-02-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b3326a00-9639-41c8-a751-772744d7dcde",
+    "label": "Lundi 16 février 2026"
+  },
+  {
+    "date": "2026-02-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5fb7992b-14dc-407e-99a0-6a2d50a78dfd",
+    "label": "Dimanche 15 février 2026"
+  },
+  {
+    "date": "2026-02-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cc879bde-7e6f-4437-a5c7-a76c3615f40a",
+    "label": "Samedi 14 février 2026"
+  },
+  {
+    "date": "2026-02-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b08593db-f817-4fbe-bef6-b40b9cae8c3a",
+    "label": "Vendredi 13 février 2026"
+  },
+  {
+    "date": "2026-02-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8c17c02a-1ea4-4b00-90b8-6dca0544b77a",
+    "label": "Jeudi 12 février 2026"
+  },
+  {
+    "date": "2026-02-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8b8af0fe-1e1a-4eaa-b698-2d68d02370e0",
+    "label": "Mercredi 11 février 2026"
+  },
+  {
+    "date": "2026-02-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4db81357-f451-43b0-b351-075741131850",
+    "label": "Mardi 10 février 2026"
+  },
+  {
+    "date": "2026-02-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/afbd0360-764c-4eef-8f25-2b1a80714eea",
+    "label": "Lundi 9 février 2026"
+  },
+  {
+    "date": "2026-02-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ec4d3da2-ef48-441e-b5dc-cdf4a4e86217",
+    "label": "Dimanche 8 février 2026"
+  },
+  {
+    "date": "2026-02-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ff7bb8e2-4072-44dd-9bde-9078c39a9107",
+    "label": "Samedi 7 février 2026"
+  },
+  {
+    "date": "2026-02-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/06b60485-c8e0-4cb0-aa80-a3dba657dda7",
+    "label": "Vendredi 6 février 2026"
+  },
+  {
+    "date": "2026-02-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8b13c5e2-a3fe-4aff-80b8-740977adf37a",
+    "label": "Jeudi 5 février 2026"
+  },
+  {
+    "date": "2026-02-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cf07cc65-f7ee-4e87-96b9-57cbadde537e",
+    "label": "Mercredi 4 février 2026"
+  },
+  {
+    "date": "2026-02-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/27d93c40-8db8-4cdc-aae7-6d0973e95a8b",
+    "label": "Mardi 3 février 2026"
+  },
+  {
+    "date": "2026-02-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d1b62203-a2cd-47e8-9978-2aadd696881c",
+    "label": "Lundi 2 février 2026"
+  },
+  {
+    "date": "2026-02-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/915a1605-36ab-45c9-8625-0d12cd6bc864",
+    "label": "Dimanche 1 février 2026"
+  },
+  {
+    "date": "2026-01-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/aeb78da3-0075-4817-a9cf-13bb2456954b",
+    "label": "Samedi 31 janvier 2026"
+  },
+  {
+    "date": "2026-01-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/70eaf0b4-1be1-47f8-afa2-53b6cdfe509b",
+    "label": "Vendredi 30 janvier 2026"
+  },
+  {
+    "date": "2026-01-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0b0f251c-81b4-4f18-82a9-ef5c6938de02",
+    "label": "Jeudi 29 janvier 2026"
+  },
+  {
+    "date": "2026-01-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6810b230-1160-4908-9b36-a25affc51791",
+    "label": "Mercredi 28 janvier 2026"
+  },
+  {
+    "date": "2026-01-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/82c39c0a-7bd8-406f-8d90-5917a3dca1a5",
+    "label": "Mardi 27 janvier 2026"
+  },
+  {
+    "date": "2026-01-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bc83b4b7-eb1b-48aa-910b-0e4a1e297cc5",
+    "label": "Lundi 26 janvier 2026"
+  },
+  {
+    "date": "2026-01-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/510c590f-ee0d-453e-954e-12f9c250ebbe",
+    "label": "Dimanche 25 janvier 2026"
+  },
+  {
+    "date": "2026-01-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f332b5ee-d38e-4dbc-a1e0-b411d303e152",
+    "label": "Samedi 24 janvier 2026"
+  },
+  {
+    "date": "2026-01-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d3b7a9ac-82e5-4477-8800-88adfbf7c23d",
+    "label": "Vendredi 23 janvier 2026"
+  },
+  {
+    "date": "2026-01-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/55ef553e-2764-4032-a683-739686cc49e5",
+    "label": "Jeudi 22 janvier 2026"
+  },
+  {
+    "date": "2026-01-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/918c4c94-a53d-4316-ae73-00ab27f481c4",
+    "label": "Mercredi 21 janvier 2026"
+  },
+  {
+    "date": "2026-01-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bda3c3ac-421a-4832-bc53-e90270d571f5",
+    "label": "Mardi 20 janvier 2026"
+  },
+  {
+    "date": "2026-01-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a41c81e4-9682-4a46-8d73-51e3889c5592",
+    "label": "Lundi 19 janvier 2026"
+  },
+  {
+    "date": "2026-01-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c67843ba-49dd-4c70-9790-d748e886c245",
+    "label": "Dimanche 18 janvier 2026"
+  },
+  {
+    "date": "2026-01-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fee1162b-6c93-48df-98c8-5fa112d5d513",
+    "label": "Samedi 17 janvier 2026"
+  },
+  {
+    "date": "2026-01-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a67d94b0-3ff1-42c3-b778-d43976e6c884",
+    "label": "Vendredi 16 janvier 2026"
+  },
+  {
+    "date": "2026-01-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/683b770c-6826-4d67-bccd-719aa6462a3a",
+    "label": "Jeudi 15 janvier 2026"
+  },
+  {
+    "date": "2026-01-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bd2aabcb-ccaf-43ec-ae8b-bdbed65deba0",
+    "label": "Mercredi 14 janvier 2026"
+  },
+  {
+    "date": "2026-01-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/78aa562c-ce3d-4672-8b47-350e186196ff",
+    "label": "Mardi 13 janvier 2026"
+  },
+  {
+    "date": "2026-01-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/81d12160-7fc3-4e71-9f04-64f151850f2d",
+    "label": "Lundi 12 janvier 2026"
+  },
+  {
+    "date": "2026-01-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d1068498-9928-4a47-b4a2-30bc1c555cfd",
+    "label": "Dimanche 11 janvier 2026"
+  },
+  {
+    "date": "2026-01-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3a5d944c-e920-4913-9eee-c1ac419ec832",
+    "label": "Samedi 10 janvier 2026"
+  },
+  {
+    "date": "2026-01-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9e836459-75d1-4be0-9c20-4ce0726edb78",
+    "label": "Vendredi 9 janvier 2026"
+  },
+  {
+    "date": "2026-01-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ca573110-7f33-4f25-88d9-ab76ead79156",
+    "label": "Jeudi 8 janvier 2026"
+  },
+  {
+    "date": "2026-01-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/11cc3796-5cbf-40c7-a4ef-2461a281d8e4",
+    "label": "Mercredi 7 janvier 2026"
+  },
+  {
+    "date": "2026-01-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/48020968-67b8-400d-90dc-9637ba277019",
+    "label": "Mardi 6 janvier 2026"
+  },
+  {
+    "date": "2026-01-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f177ebb2-264b-460c-9b7e-0deba5719006",
+    "label": "Lundi 5 janvier 2026"
+  },
+  {
+    "date": "2026-01-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cfc9e285-f538-4fbd-8276-0f77becf1a48",
+    "label": "Dimanche 4 janvier 2026"
+  },
+  {
+    "date": "2026-01-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/699d8d4c-a98c-48d1-af27-2496e2c2c702",
+    "label": "Samedi 3 janvier 2026"
+  },
+  {
+    "date": "2026-01-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/735e24ec-557a-4d26-ba56-a0eedcd585a6",
+    "label": "Vendredi 2 janvier 2026"
+  },
+  {
+    "date": "2025-12-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d9e9976d-820f-4c4f-8002-ad1368351c39",
+    "label": "Mercredi 31 décembre 2025"
+  },
+  {
+    "date": "2025-12-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8d676fbb-1c06-4577-ade9-d540e4a08bff",
+    "label": "Mardi 30 décembre 2025"
+  },
+  {
+    "date": "2025-12-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3e22a3ff-e7ed-4b5d-b5c7-684117a41e06",
+    "label": "Lundi 29 décembre 2025"
+  },
+  {
+    "date": "2025-12-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8314d18c-0268-40ec-bea2-7d69f622aa9f",
+    "label": "Dimanche 28 décembre 2025"
+  },
+  {
+    "date": "2025-12-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/71bfc5c6-a527-483e-ac39-8a20f13ac1fa",
+    "label": "Samedi 27 décembre 2025"
+  },
+  {
+    "date": "2025-12-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4e75a884-36fd-46b2-8972-fe8fb4a087f9",
+    "label": "Vendredi 26 décembre 2025"
+  },
+  {
+    "date": "2025-12-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/60739e0b-fcbd-49fd-8fe6-ddc246b59d66",
+    "label": "Mercredi 24 décembre 2025"
+  },
+  {
+    "date": "2025-12-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3550179d-8e11-4166-98f5-915760fea847",
+    "label": "Mardi 23 décembre 2025"
+  },
+  {
+    "date": "2025-12-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b6d0e2bf-ed81-4122-95fc-48b6f7d64935",
+    "label": "Lundi 22 décembre 2025"
+  },
+  {
+    "date": "2025-12-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d83f5fab-17a0-47a1-85cd-f4e86ff86ad0",
+    "label": "Dimanche 21 décembre 2025"
+  },
+  {
+    "date": "2025-12-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d16e6f26-faac-4731-9f75-9e482fa922a8",
+    "label": "Samedi 20 décembre 2025"
+  },
+  {
+    "date": "2025-12-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4a8d0119-8b03-4a87-9629-da42672995d8",
+    "label": "Vendredi 19 décembre 2025"
+  },
+  {
+    "date": "2025-12-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ef810990-6f38-4202-b644-3802cc99da94",
+    "label": "Jeudi 18 décembre 2025"
+  },
+  {
+    "date": "2025-12-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d72426b2-7812-4e2d-a16b-c11bb96c761a",
+    "label": "Mercredi 17 décembre 2025"
+  },
+  {
+    "date": "2025-12-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a79360ed-8128-4b96-be8d-809d878d32a5",
+    "label": "Mardi 16 décembre 2025"
+  },
+  {
+    "date": "2025-12-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cb139432-a0a6-415b-9c8c-719c20eb9067",
+    "label": "Lundi 15 décembre 2025"
+  },
+  {
+    "date": "2025-12-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9b8e801c-f7f3-4f47-ab54-1db7eb26ac7d",
+    "label": "Dimanche 14 décembre 2025"
+  },
+  {
+    "date": "2025-12-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fb0273e3-224e-4e35-84e7-95c0ce00e185",
+    "label": "Samedi 13 décembre 2025"
+  },
+  {
+    "date": "2025-12-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f989a2d0-3ccc-4587-a08c-3b4f1bd876a1",
+    "label": "Vendredi 12 décembre 2025"
+  },
+  {
+    "date": "2025-12-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/845bd052-83cf-4f0c-98d8-cdf473435117",
+    "label": "Jeudi 11 décembre 2025"
+  },
+  {
+    "date": "2025-12-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f13b1d29-b186-4607-8f9c-50de7f9d89bb",
+    "label": "Mercredi 10 décembre 2025"
+  },
+  {
+    "date": "2025-12-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5683579c-b24f-48f1-b343-08554805633e",
+    "label": "Mardi 9 décembre 2025"
+  },
+  {
+    "date": "2025-12-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dc8c64f2-6cf0-4c74-b007-4765957791a1",
+    "label": "Lundi 8 décembre 2025"
+  },
+  {
+    "date": "2025-12-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d5a4bb6b-2de8-4877-9217-7bf3089926b4",
+    "label": "Dimanche 7 décembre 2025"
+  },
+  {
+    "date": "2025-12-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c38672a5-c411-44e5-a82e-77bf51abce44",
+    "label": "Samedi 6 décembre 2025"
+  },
+  {
+    "date": "2025-12-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/69508588-c62d-4051-bad9-73cf9038d3c9",
+    "label": "Vendredi 5 décembre 2025"
+  },
+  {
+    "date": "2025-12-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7fe0d2ca-4638-49d2-9bd1-badca4ab7652",
+    "label": "Jeudi 4 décembre 2025"
+  },
+  {
+    "date": "2025-12-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e03672d6-ddba-4c41-b7ae-91fa9ac69458",
+    "label": "Mercredi 3 décembre 2025"
+  },
+  {
+    "date": "2025-12-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8742929c-4d44-42e6-83ff-9ebd665ca40e",
+    "label": "Mardi 2 décembre 2025"
+  },
+  {
+    "date": "2025-12-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c508cf54-9c5b-44fb-bcfa-518261d3b9d9",
+    "label": "Lundi 1 décembre 2025"
+  },
+  {
+    "date": "2025-11-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/77278ec8-9cb4-481a-b503-d475a77bd768",
+    "label": "Dimanche 30 novembre 2025"
+  },
+  {
+    "date": "2025-11-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2a34bd8b-e68a-431e-8091-f48cfba2293c",
+    "label": "Samedi 29 novembre 2025"
+  },
+  {
+    "date": "2025-11-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f92686f0-b3db-44a7-b257-85eec92e7fa8",
+    "label": "Vendredi 28 novembre 2025"
+  },
+  {
+    "date": "2025-11-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/151f2759-5870-4120-8888-471c6bc78da9",
+    "label": "Jeudi 27 novembre 2025"
+  },
+  {
+    "date": "2025-11-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/169b473f-dcb7-465c-9ab1-9af889339c08",
+    "label": "Mercredi 26 novembre 2025"
+  },
+  {
+    "date": "2025-11-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cd324228-34fa-4ac3-9b0a-79ce26437fb5",
+    "label": "Mardi 25 novembre 2025"
+  },
+  {
+    "date": "2025-11-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7e49251a-05e6-4be0-9e79-ae871a36dd0a",
+    "label": "Lundi 24 novembre 2025"
+  },
+  {
+    "date": "2025-11-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a65ebe5a-a463-475c-bf3d-5ad851053201",
+    "label": "Dimanche 23 novembre 2025"
+  },
+  {
+    "date": "2025-11-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9a62c577-97a2-48a9-addb-2113572a880f",
+    "label": "Samedi 22 novembre 2025"
+  },
+  {
+    "date": "2025-11-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6e206d7e-628c-4d1b-89a9-a74c9a9388a3",
+    "label": "Vendredi 21 novembre 2025"
+  },
+  {
+    "date": "2025-11-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/80e49a1b-4937-4786-8ed6-8341348ff8e8",
+    "label": "Jeudi 20 novembre 2025"
+  },
+  {
+    "date": "2025-11-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/731f8e2c-2c09-4943-ba15-8d82b7915bec",
+    "label": "Mercredi 19 novembre 2025"
+  },
+  {
+    "date": "2025-11-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/16648c14-969f-4485-8cea-3c018be32343",
+    "label": "Mardi 18 novembre 2025"
+  },
+  {
+    "date": "2025-11-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b202e432-0cca-4942-a517-671858fc34b3",
+    "label": "Lundi 17 novembre 2025"
+  },
+  {
+    "date": "2025-11-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d422e11f-b114-4c5e-9219-636a85e93abe",
+    "label": "Dimanche 16 novembre 2025"
+  },
+  {
+    "date": "2025-11-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bf43bfb1-3ead-4594-819b-79f1665b4bc9",
+    "label": "Samedi 15 novembre 2025"
+  },
+  {
+    "date": "2025-11-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d311a478-6f6b-4162-ac77-4ff8635aad22",
+    "label": "Vendredi 14 novembre 2025"
+  },
+  {
+    "date": "2025-11-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/235ba780-d0fe-4554-9872-acafeb4507a4",
+    "label": "Jeudi 13 novembre 2025"
+  },
+  {
+    "date": "2025-11-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/13d642af-110a-47f8-8316-92718c2541a5",
+    "label": "Mercredi 12 novembre 2025"
+  },
+  {
+    "date": "2025-11-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/14ce9705-668c-416f-9b32-d04c97430f02",
+    "label": "Mardi 11 novembre 2025"
+  },
+  {
+    "date": "2025-11-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2beec4b5-999c-442a-9579-0d2fd71274f4",
+    "label": "Lundi 10 novembre 2025"
+  },
+  {
+    "date": "2025-11-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/585a2c12-312d-4819-b1f2-401679d23e98",
+    "label": "Dimanche 9 novembre 2025"
+  },
+  {
+    "date": "2025-11-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e23395eb-82c4-4b52-b209-ab8ac9e07cd1",
+    "label": "Samedi 8 novembre 2025"
+  },
+  {
+    "date": "2025-11-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/022eca91-abef-40f4-835d-03a386eecc11",
+    "label": "Vendredi 7 novembre 2025"
+  },
+  {
+    "date": "2025-11-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/133250df-e3c7-42d5-86f4-dcc4dcf98ea0",
+    "label": "Jeudi 6 novembre 2025"
+  },
+  {
+    "date": "2025-11-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3b599afa-4907-459f-814b-418c7e57f322",
+    "label": "Mercredi 5 novembre 2025"
+  },
+  {
+    "date": "2025-11-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8b4c038c-7e52-46d8-8e8e-dceade6a2d23",
+    "label": "Mardi 4 novembre 2025"
+  },
+  {
+    "date": "2025-11-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dbab2f21-0d97-437b-a132-66b3b4ff6a2a",
+    "label": "Lundi 3 novembre 2025"
+  },
+  {
+    "date": "2025-11-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d841d83e-4e34-4bce-9a8a-0697908b4dd3",
+    "label": "Dimanche 2 novembre 2025"
+  },
+  {
+    "date": "2025-11-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/099ef44f-a478-49b6-9022-0f469e64d7c7",
+    "label": "Samedi 1 novembre 2025"
+  },
+  {
+    "date": "2025-10-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/66794312-69b4-4db6-b21e-258cf29d7427",
+    "label": "Vendredi 31 octobre 2025"
+  },
+  {
+    "date": "2025-10-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fb7d270f-af20-4938-bdf9-b5c9492f0f8f",
+    "label": "Jeudi 30 octobre 2025"
+  },
+  {
+    "date": "2025-10-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4899810b-02ee-409f-979e-0677ca4f379b",
+    "label": "Mercredi 29 octobre 2025"
+  },
+  {
+    "date": "2025-10-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8795cc8a-0a72-49ba-9d5a-8981cb213a4e",
+    "label": "Mardi 28 octobre 2025"
+  },
+  {
+    "date": "2025-10-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/700351a9-bec9-46eb-babf-2ba209235ae1",
+    "label": "Lundi 27 octobre 2025"
+  },
+  {
+    "date": "2025-10-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4dcee4fa-7f00-4d64-bb79-7f514154e855",
+    "label": "Dimanche 26 octobre 2025"
+  },
+  {
+    "date": "2025-10-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1e3ee3fa-d5b1-45e4-9d90-e51a1dbc74c6",
+    "label": "Samedi 25 octobre 2025"
+  },
+  {
+    "date": "2025-10-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5c2966f7-f74d-415f-a57b-97a18c4947bf",
+    "label": "Vendredi 24 octobre 2025"
+  },
+  {
+    "date": "2025-10-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c54e3142-6cb5-406d-9c00-5154f9580249",
+    "label": "Jeudi 23 octobre 2025"
+  },
+  {
+    "date": "2025-10-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0ee671ff-5fc7-43b2-9969-042fce33d8a1",
+    "label": "Mercredi 22 octobre 2025"
+  },
+  {
+    "date": "2025-10-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e3fa5e86-4727-4d17-99a7-1d2f469000ea",
+    "label": "Mardi 21 octobre 2025"
+  },
+  {
+    "date": "2025-10-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b2e6d009-0d2e-476f-b297-423969879b9f",
+    "label": "Lundi 20 octobre 2025"
+  },
+  {
+    "date": "2025-10-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c10de356-68ac-4966-93d5-ea0ceb921b30",
+    "label": "Dimanche 19 octobre 2025"
+  },
+  {
+    "date": "2025-10-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/30764a26-c148-44e5-a860-702c64c16f41",
+    "label": "Samedi 18 octobre 2025"
+  },
+  {
+    "date": "2025-10-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/12f292f5-4653-46fd-87b5-17a921fc558a",
+    "label": "Vendredi 17 octobre 2025"
+  },
+  {
+    "date": "2025-10-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e1571a01-82ba-4cc5-b0de-646449f3faf4",
+    "label": "Jeudi 16 octobre 2025"
+  },
+  {
+    "date": "2025-10-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6b0d4372-8dc6-462e-a7a3-9ba0ac4efd53",
+    "label": "Mercredi 15 octobre 2025"
+  },
+  {
+    "date": "2025-10-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1bc0d107-9f4d-45b8-99d3-f29066ccc4f9",
+    "label": "Mardi 14 octobre 2025"
+  },
+  {
+    "date": "2025-10-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cdd60132-1dda-4d3e-b42c-834666cebed0",
+    "label": "Lundi 13 octobre 2025"
+  },
+  {
+    "date": "2025-10-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0372e273-f559-4ed8-b61c-a989956978ed",
+    "label": "Dimanche 12 octobre 2025"
+  },
+  {
+    "date": "2025-10-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7b297a9e-1faa-4970-90c5-04eb162b328c",
+    "label": "Samedi 11 octobre 2025"
+  },
+  {
+    "date": "2025-10-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c208a7de-b95c-4f17-a5f3-87d37900c748",
+    "label": "Vendredi 10 octobre 2025"
+  },
+  {
+    "date": "2025-10-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e96c047b-6a14-46ba-b06c-cd2fd225e976",
+    "label": "Jeudi 9 octobre 2025"
+  },
+  {
+    "date": "2025-10-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e1cc3686-d393-43f1-984a-08b58ceb67d4",
+    "label": "Mercredi 8 octobre 2025"
+  },
+  {
+    "date": "2025-10-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8a21cefa-e088-4aea-8cb5-a07f791a2b19",
+    "label": "Mardi 7 octobre 2025"
+  },
+  {
+    "date": "2025-10-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f1783a84-9948-426d-b1f6-af0ed83772b5",
+    "label": "Lundi 6 octobre 2025"
+  },
+  {
+    "date": "2025-10-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/31e71b8f-6c52-4287-a4da-692f3bb0b0a6",
+    "label": "Dimanche 5 octobre 2025"
+  },
+  {
+    "date": "2025-10-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a3c5a571-5af8-49d0-a8f1-b852eedc0153",
+    "label": "Samedi 4 octobre 2025"
+  },
+  {
+    "date": "2025-10-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fa643c46-69fd-4c83-877d-fff85b75008f",
+    "label": "Vendredi 3 octobre 2025"
+  },
+  {
+    "date": "2025-10-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b1dcd8fe-0dcb-4b43-b5a1-62e414492f2a",
+    "label": "Jeudi 2 octobre 2025"
+  },
+  {
+    "date": "2025-10-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/281c0f05-fd85-4c77-821f-9821a126df73",
+    "label": "Mercredi 1 octobre 2025"
+  },
+  {
+    "date": "2025-09-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c2c7c8d5-b45e-4da0-bb86-6b2bfd843094",
+    "label": "Mardi 30 septembre 2025"
+  },
+  {
+    "date": "2025-09-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1baaa33b-4faa-4ed1-9004-bd63bbdc023a",
+    "label": "Lundi 29 septembre 2025"
+  },
+  {
+    "date": "2025-09-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2678c670-7c48-4d28-92fd-429ad250f75e",
+    "label": "Dimanche 28 septembre 2025"
+  },
+  {
+    "date": "2025-09-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/22090333-e726-4614-824a-8302e2bf8743",
+    "label": "Samedi 27 septembre 2025"
+  },
+  {
+    "date": "2025-09-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6a51ab7f-8407-4cbe-87a6-8e092cf2b820",
+    "label": "Vendredi 26 septembre 2025"
+  },
+  {
+    "date": "2025-09-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c8c2d597-0ac4-4061-b539-28e84aa73912",
+    "label": "Jeudi 25 septembre 2025"
+  },
+  {
+    "date": "2025-09-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3ff27e3d-d0d8-4ed4-abdf-bfa3a034a262",
+    "label": "Mercredi 24 septembre 2025"
+  },
+  {
+    "date": "2025-09-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f154533a-1d3e-4683-83fe-529caede54db",
+    "label": "Mardi 23 septembre 2025"
+  },
+  {
+    "date": "2025-09-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1401682c-2ea7-4bf7-a846-614c1403ff16",
+    "label": "Lundi 22 septembre 2025"
+  },
+  {
+    "date": "2025-09-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3e2a0649-14c0-4200-94ac-4101f6cfd961",
+    "label": "Dimanche 21 septembre 2025"
+  },
+  {
+    "date": "2025-09-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/264a5f08-b12d-4689-9dc0-8275a8b3b7d5",
+    "label": "Samedi 20 septembre 2025"
+  },
+  {
+    "date": "2025-09-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7b9fbfd4-ba3f-45fd-bfd3-4f13e64f76e1",
+    "label": "Vendredi 19 septembre 2025"
+  },
+  {
+    "date": "2025-09-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2ca29fc5-443a-4512-b9d8-f287d2e6a359",
+    "label": "Jeudi 18 septembre 2025"
+  },
+  {
+    "date": "2025-09-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8dda4b79-8be7-42a9-a4e0-4f317da69817",
+    "label": "Mercredi 17 septembre 2025"
+  },
+  {
+    "date": "2025-09-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4bcb2054-03b1-4686-bab4-9b41df64b6ed",
+    "label": "Mardi 16 septembre 2025"
+  },
+  {
+    "date": "2025-09-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ee64bacf-f1a0-45c7-8d6f-18eea2193dbf",
+    "label": "Lundi 15 septembre 2025"
+  },
+  {
+    "date": "2025-09-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3c155b33-5979-4f95-b2bc-691a07881ed5",
+    "label": "Dimanche 14 septembre 2025"
+  },
+  {
+    "date": "2025-09-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1a98523d-e6cc-4acf-b8cd-a64d8f54b47c",
+    "label": "Samedi 13 septembre 2025"
+  },
+  {
+    "date": "2025-09-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a5cfb23d-9fb8-457e-8b46-4af5a366c24d",
+    "label": "Vendredi 12 septembre 2025"
+  },
+  {
+    "date": "2025-09-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/989ea5ef-62bb-49e6-9250-ceebec6804e3",
+    "label": "Jeudi 11 septembre 2025"
+  },
+  {
+    "date": "2025-09-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/31bf9332-da9c-478f-ae52-573bb0620598",
+    "label": "Mercredi 10 septembre 2025"
+  },
+  {
+    "date": "2025-09-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/72b8184e-009c-4222-9b2b-0832e8ee312c",
+    "label": "Mardi 9 septembre 2025"
+  },
+  {
+    "date": "2025-09-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d3aa862e-905b-400f-b62c-ba60864c535d",
+    "label": "Lundi 8 septembre 2025"
+  },
+  {
+    "date": "2025-09-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/746fdf9e-dd44-4f31-8adf-bdf84806a60f",
+    "label": "Dimanche 7 septembre 2025"
+  },
+  {
+    "date": "2025-09-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a97aa4e2-37ab-4729-8b89-33d478c9d915",
+    "label": "Samedi 6 septembre 2025"
+  },
+  {
+    "date": "2025-09-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/72b2fa52-57a2-4754-9ca6-0b081f644146",
+    "label": "Vendredi 5 septembre 2025"
+  },
+  {
+    "date": "2025-09-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/56ff75a1-8c5c-4a3b-b37c-229434d1e164",
+    "label": "Jeudi 4 septembre 2025"
+  },
+  {
+    "date": "2025-09-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/002c7828-80e7-4f3f-a520-6e508da1abd0",
+    "label": "Mercredi 3 septembre 2025"
+  },
+  {
+    "date": "2025-09-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/481db698-a974-43ea-9032-b14b4747b247",
+    "label": "Mardi 2 septembre 2025"
+  },
+  {
+    "date": "2025-09-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/905054a1-9327-4001-9dc0-2b2c5111984a",
+    "label": "Lundi 1 septembre 2025"
+  },
+  {
+    "date": "2025-08-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fdcaf551-4e71-4b0f-bcaf-941ccd3e9491",
+    "label": "Dimanche 31 août 2025"
+  },
+  {
+    "date": "2025-08-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8742426f-c0ad-40db-9f77-0cc645064eb0",
+    "label": "Samedi 30 août 2025"
+  },
+  {
+    "date": "2025-08-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a9fb82cd-b9c3-4ec9-a518-6d3290e25189",
+    "label": "Vendredi 29 août 2025"
+  },
+  {
+    "date": "2025-08-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dc19022a-530b-4a4c-874e-668c6a5c9853",
+    "label": "Jeudi 28 août 2025"
+  },
+  {
+    "date": "2025-08-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ce7eb5bd-c281-4d18-b647-eee91deb7dfb",
+    "label": "Mercredi 27 août 2025"
+  },
+  {
+    "date": "2025-08-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6a48273d-7f77-4f05-98e5-17e8f52a34e2",
+    "label": "Mardi 26 août 2025"
+  },
+  {
+    "date": "2025-08-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1225c8ea-c2cd-4173-95a8-90545363a283",
+    "label": "Lundi 25 août 2025"
+  },
+  {
+    "date": "2025-08-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fc720fea-b976-4b9a-b8e2-9091538dc424",
+    "label": "Dimanche 24 août 2025"
+  },
+  {
+    "date": "2025-08-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/35117268-aa79-4dbb-a4d8-3cc5668a6f33",
+    "label": "Samedi 23 août 2025"
+  },
+  {
+    "date": "2025-08-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b9285df0-c79f-46eb-9e5c-0ca19bebcd2f",
+    "label": "Vendredi 22 août 2025"
+  },
+  {
+    "date": "2025-08-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4383c8ae-f70f-4430-9ba4-7279a6629951",
+    "label": "Jeudi 21 août 2025"
+  },
+  {
+    "date": "2025-08-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ca2f25bb-4839-41a1-ab10-d5dfe0584a94",
+    "label": "Mercredi 20 août 2025"
+  },
+  {
+    "date": "2025-08-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ab493eb1-34d5-45a1-b157-b2f9ec15d4b2",
+    "label": "Mardi 19 août 2025"
+  },
+  {
+    "date": "2025-08-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7daf3b28-183b-4987-aa43-de75bcf62b8f",
+    "label": "Lundi 18 août 2025"
+  },
+  {
+    "date": "2025-08-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c9fc8372-3015-4eb6-8e79-d97f6a0c6f8d",
+    "label": "Dimanche 17 août 2025"
+  },
+  {
+    "date": "2025-08-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/81ba3e6a-ff1f-46f1-bd0a-0952c46b365d",
+    "label": "Samedi 16 août 2025"
+  },
+  {
+    "date": "2025-08-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0767cd77-7647-4423-9ddd-0817e3a89e58",
+    "label": "Vendredi 15 août 2025"
+  },
+  {
+    "date": "2025-08-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b50c2194-4465-4c61-8689-5a43c2162a6f",
+    "label": "Jeudi 14 août 2025"
+  },
+  {
+    "date": "2025-08-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/09abec45-69c1-4551-b316-1722640ccd6f",
+    "label": "Mercredi 13 août 2025"
+  },
+  {
+    "date": "2025-08-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3b5a6665-fcac-4b58-a297-5cf1a77ad4d2",
+    "label": "Mardi 12 août 2025"
+  },
+  {
+    "date": "2025-08-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/15da1860-17f0-4b0c-92f0-35f804322eb1",
+    "label": "Lundi 11 août 2025"
+  },
+  {
+    "date": "2025-08-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d83efc9b-f5b2-4ec5-b314-01a852138306",
+    "label": "Dimanche 10 août 2025"
+  },
+  {
+    "date": "2025-08-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ee14b787-075f-4065-b451-b017d8478a89",
+    "label": "Samedi 9 août 2025"
+  },
+  {
+    "date": "2025-08-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3098bfa1-fe0e-4354-b6e1-412f0ee594d3",
+    "label": "Vendredi 8 août 2025"
+  },
+  {
+    "date": "2025-08-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cf4dc86c-fed2-4f96-8756-8599fad0b62f",
+    "label": "Jeudi 7 août 2025"
+  },
+  {
+    "date": "2025-08-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/038a418c-a8d0-4738-a35c-a4f210733dec",
+    "label": "Mercredi 6 août 2025"
+  },
+  {
+    "date": "2025-08-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cf70cd9b-440c-4471-888c-2997933d2f37",
+    "label": "Mardi 5 août 2025"
+  },
+  {
+    "date": "2025-08-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8a1d0c40-5a6f-42a6-8f18-9bf46efd0e61",
+    "label": "Lundi 4 août 2025"
+  },
+  {
+    "date": "2025-08-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/84cfbc7f-4fb7-4834-b64a-8d72cda224a0",
+    "label": "Dimanche 3 août 2025"
+  },
+  {
+    "date": "2025-08-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/565e3ee7-86d1-4737-964f-e0ecd38844b2",
+    "label": "Samedi 2 août 2025"
+  },
+  {
+    "date": "2025-08-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d4c72779-f588-4810-bcb2-b4111f597e90",
+    "label": "Vendredi 1 août 2025"
+  },
+  {
+    "date": "2025-07-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c2b55c49-6858-4a3c-83a9-7fc7b1c0d4e9",
+    "label": "Jeudi 31 juillet 2025"
+  },
+  {
+    "date": "2025-07-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/205fafbb-d32c-40ad-a106-c7b8c5dd377c",
+    "label": "Mercredi 30 juillet 2025"
+  },
+  {
+    "date": "2025-07-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/48bfe023-0fc9-4f50-9cde-96b225148d6f",
+    "label": "Mardi 29 juillet 2025"
+  },
+  {
+    "date": "2025-07-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3ae33962-0f40-48e2-819b-6cb729a9ba59",
+    "label": "Lundi 28 juillet 2025"
+  },
+  {
+    "date": "2025-07-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f395c61e-b4c6-4481-860f-a2cccc96224e",
+    "label": "Dimanche 27 juillet 2025"
+  },
+  {
+    "date": "2025-07-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fb95b985-af6a-4e19-8f3f-5b205dfbe303",
+    "label": "Samedi 26 juillet 2025"
+  },
+  {
+    "date": "2025-07-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9b5911bb-aeba-46f2-b45a-655a18e13ecf",
+    "label": "Vendredi 25 juillet 2025"
+  },
+  {
+    "date": "2025-07-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/49352c81-b6f7-4ce2-bc4c-5c3dffad4ca2",
+    "label": "Jeudi 24 juillet 2025"
+  },
+  {
+    "date": "2025-07-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0fbc6a3d-4afa-4bd9-a376-891073891c27",
+    "label": "Mercredi 23 juillet 2025"
+  },
+  {
+    "date": "2025-07-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dabbf6cf-407d-49b6-8d13-332f7a7b55c8",
+    "label": "Mardi 22 juillet 2025"
+  },
+  {
+    "date": "2025-07-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/006fba94-5b03-4ab8-9db3-1cc8b81feadc",
+    "label": "Lundi 21 juillet 2025"
+  },
+  {
+    "date": "2025-07-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d79973be-cbad-4375-b4f0-b6dd29f99a05",
+    "label": "Dimanche 20 juillet 2025"
+  },
+  {
+    "date": "2025-07-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c306cbdb-38fe-440e-90be-7229f731b78d",
+    "label": "Samedi 19 juillet 2025"
+  },
+  {
+    "date": "2025-07-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6038159c-b6b0-4662-8aca-99b5f98c95ed",
+    "label": "Vendredi 18 juillet 2025"
+  },
+  {
+    "date": "2025-07-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/08d6ab7d-d2fc-4197-9d96-1ac1d63b9e14",
+    "label": "Jeudi 17 juillet 2025"
+  },
+  {
+    "date": "2025-07-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cbe39e45-201e-40b0-8abf-d875891a7db6",
+    "label": "Mercredi 16 juillet 2025"
+  },
+  {
+    "date": "2025-07-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5905e233-bd1b-43bc-9c0b-732ea58f5ba9",
+    "label": "Mardi 15 juillet 2025"
+  },
+  {
+    "date": "2025-07-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a57fc999-3636-4752-a74e-d71a917a38a1",
+    "label": "Lundi 14 juillet 2025"
+  },
+  {
+    "date": "2025-07-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c72a80ce-2d83-4869-bc97-a12ac5962fbf",
+    "label": "Dimanche 13 juillet 2025"
+  },
+  {
+    "date": "2025-07-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ad1ce740-9607-4247-a3aa-5966539656d8",
+    "label": "Samedi 12 juillet 2025"
+  },
+  {
+    "date": "2025-07-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/49e74b28-2fb1-455a-beea-4121e4191dc4",
+    "label": "Vendredi 11 juillet 2025"
+  },
+  {
+    "date": "2025-07-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/684ad342-e535-4be1-8b49-f5b75688e116",
+    "label": "Jeudi 10 juillet 2025"
+  },
+  {
+    "date": "2025-07-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f3348cdc-7b63-42e9-a3f1-b63f853e9b59",
+    "label": "Mercredi 9 juillet 2025"
+  },
+  {
+    "date": "2025-07-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bcf194ab-8fd4-43fc-b34a-f2d240f25a21",
+    "label": "Mardi 8 juillet 2025"
+  },
+  {
+    "date": "2025-07-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c62470bb-1970-4d3d-be84-61c4ba421a2f",
+    "label": "Lundi 7 juillet 2025"
+  },
+  {
+    "date": "2025-07-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cfe427db-fee4-42a4-839d-d91471b3aca3",
+    "label": "Dimanche 6 juillet 2025"
+  },
+  {
+    "date": "2025-07-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/da809e9b-18cd-4554-85e4-428fb774be2a",
+    "label": "Samedi 5 juillet 2025"
+  },
+  {
+    "date": "2025-07-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/72579c2a-d1d6-4b8d-9540-db1e819bb1ec",
+    "label": "Vendredi 4 juillet 2025"
+  },
+  {
+    "date": "2025-07-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/61ae4b56-8bf1-441c-9776-165b81f1b43e",
+    "label": "Jeudi 3 juillet 2025"
+  },
+  {
+    "date": "2025-07-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/119eb0f9-be59-40d7-b41a-96104dee62f2",
+    "label": "Mercredi 2 juillet 2025"
+  },
+  {
+    "date": "2025-07-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/934cda50-aec5-4beb-a861-24ca1760d085",
+    "label": "Mardi 1 juillet 2025"
+  },
+  {
+    "date": "2025-06-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/394aa281-00e2-44e4-9ee2-636a7eb85d02",
+    "label": "Lundi 30 juin 2025"
+  },
+  {
+    "date": "2025-06-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/814df6e9-b5a2-45cf-bee2-afe0e41edaf8",
+    "label": "Dimanche 29 juin 2025"
+  },
+  {
+    "date": "2025-06-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/05f52ac7-51df-4d8d-b210-c176eafee714",
+    "label": "Samedi 28 juin 2025"
+  },
+  {
+    "date": "2025-06-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7571c8da-4a6b-43f5-b1ee-76a737f40dfa",
+    "label": "Vendredi 27 juin 2025"
+  },
+  {
+    "date": "2025-06-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8332a142-5d45-4418-a6aa-60f251ff5933",
+    "label": "Jeudi 26 juin 2025"
+  },
+  {
+    "date": "2025-06-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b2d2fcd1-34d2-4403-a68c-b5f41d919c1e",
+    "label": "Mercredi 25 juin 2025"
+  },
+  {
+    "date": "2025-06-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f511df63-7c9d-4215-876b-a79945518ce1",
+    "label": "Mardi 24 juin 2025"
+  },
+  {
+    "date": "2025-06-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6431b8bb-0341-4526-a6f4-2da390bdc10c",
+    "label": "Lundi 23 juin 2025"
+  },
+  {
+    "date": "2025-06-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dc1688c5-9a35-4919-9843-6fd678b5afb6",
+    "label": "Dimanche 22 juin 2025"
+  },
+  {
+    "date": "2025-06-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b2f247d1-9d22-4f2c-9e10-99f1553f463f",
+    "label": "Samedi 21 juin 2025"
+  },
+  {
+    "date": "2025-06-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9af05679-6307-4c21-9f6f-2424fb04c5d4",
+    "label": "Vendredi 20 juin 2025"
+  },
+  {
+    "date": "2025-06-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3a4aab49-0dd7-4069-8a5b-ccef33065c08",
+    "label": "Jeudi 19 juin 2025"
+  },
+  {
+    "date": "2025-06-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/94032e7f-672a-48ea-8401-4ea5db84b304",
+    "label": "Mercredi 18 juin 2025"
+  },
+  {
+    "date": "2025-06-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5118fcda-af3f-47dc-af76-1e1e3d17a9bc",
+    "label": "Mardi 17 juin 2025"
+  },
+  {
+    "date": "2025-06-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1e93950c-2bce-4c62-8706-616ebb4f9031",
+    "label": "Lundi 16 juin 2025"
+  },
+  {
+    "date": "2025-06-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cd23b2f6-223a-4c6a-8ffa-ee59c3473c89",
+    "label": "Dimanche 15 juin 2025"
+  },
+  {
+    "date": "2025-06-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a8d873a2-9f27-4318-8a71-6852a89eb2ef",
+    "label": "Samedi 14 juin 2025"
+  },
+  {
+    "date": "2025-06-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c9c7721d-cf2a-4eea-a26c-524101d62b8d",
+    "label": "Vendredi 13 juin 2025"
+  },
+  {
+    "date": "2025-06-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/38c7be50-c2b3-450e-8a85-8468b4f7a8cf",
+    "label": "Jeudi 12 juin 2025"
+  },
+  {
+    "date": "2025-06-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1e6e4123-4001-4099-989a-d478fa69c47c",
+    "label": "Mercredi 11 juin 2025"
+  },
+  {
+    "date": "2025-06-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7098e686-9f60-4b12-8aaa-d48efecfea39",
+    "label": "Mardi 10 juin 2025"
+  },
+  {
+    "date": "2025-06-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0f6e04b9-094a-4f58-bbf9-8863372e721d",
+    "label": "Lundi 9 juin 2025"
+  },
+  {
+    "date": "2025-06-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4ba12dc9-9e21-47d5-969d-3cb6f6648f21",
+    "label": "Dimanche 8 juin 2025"
+  },
+  {
+    "date": "2025-06-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fab51f48-9f84-4505-a8cf-6cac1368e5cb",
+    "label": "Samedi 7 juin 2025"
+  },
+  {
+    "date": "2025-06-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/39342fb2-2e47-436a-995f-7a9f46d44469",
+    "label": "Vendredi 6 juin 2025"
+  },
+  {
+    "date": "2025-06-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3bc4a7a3-18dc-49bd-9d2a-b6ce6bc4eba5",
+    "label": "Jeudi 5 juin 2025"
+  },
+  {
+    "date": "2025-06-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/270f46f0-fe13-4d63-bf6d-f2d004cb53fc",
+    "label": "Mercredi 4 juin 2025"
+  },
+  {
+    "date": "2025-06-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1dd70a9b-32e7-4c00-9ee3-54f0143e40ab",
+    "label": "Mardi 3 juin 2025"
+  },
+  {
+    "date": "2025-06-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/78ab3492-5756-44ac-b7e1-6c586fa27fc5",
+    "label": "Lundi 2 juin 2025"
+  },
+  {
+    "date": "2025-06-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/78e96f34-7ea4-4d31-b8a0-c475d721fad1",
+    "label": "Dimanche 1 juin 2025"
+  },
+  {
+    "date": "2025-05-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/476dbbf8-0d83-47b7-88f3-ed8cf3723b3d",
+    "label": "Samedi 31 mai 2025"
+  },
+  {
+    "date": "2025-05-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/97cda709-a45b-44d6-8e4e-b38e0f57af66",
+    "label": "Vendredi 30 mai 2025"
+  },
+  {
+    "date": "2025-05-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d3b6f2c6-1014-4a42-91df-fb5b12f655eb",
+    "label": "Jeudi 29 mai 2025"
+  },
+  {
+    "date": "2025-05-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9de2e001-8d64-40c2-8c23-67d54450dfef",
+    "label": "Mercredi 28 mai 2025"
+  },
+  {
+    "date": "2025-05-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d9ea0c0d-ccf9-49c6-b769-7bd24bd0cabd",
+    "label": "Mardi 27 mai 2025"
+  },
+  {
+    "date": "2025-05-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7b44d455-37c1-4631-b210-2feb666512f6",
+    "label": "Lundi 26 mai 2025"
+  },
+  {
+    "date": "2025-05-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3cecbdb0-7b1a-4489-9735-361bd95a8c04",
+    "label": "Dimanche 25 mai 2025"
+  },
+  {
+    "date": "2025-05-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d8323bec-571c-4bc1-8bb3-c2546c114e4c",
+    "label": "Samedi 24 mai 2025"
+  },
+  {
+    "date": "2025-05-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f88e3f5e-4823-4abf-a811-6bbac1b9e26b",
+    "label": "Vendredi 23 mai 2025"
+  },
+  {
+    "date": "2025-05-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/62408254-086f-4dde-9502-6ebecfc9f021",
+    "label": "Jeudi 22 mai 2025"
+  },
+  {
+    "date": "2025-05-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/271f3ec0-d9d5-4ec6-9131-36a4d6de4ccf",
+    "label": "Mercredi 21 mai 2025"
+  },
+  {
+    "date": "2025-05-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/175e07ac-f56c-487f-bd1f-2d471717f40c",
+    "label": "Mardi 20 mai 2025"
+  },
+  {
+    "date": "2025-05-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ce898b73-d5c7-44eb-9f58-9582d385641e",
+    "label": "Lundi 19 mai 2025"
+  },
+  {
+    "date": "2025-05-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7ff28d88-5710-4997-9b96-d7a9b105121f",
+    "label": "Dimanche 18 mai 2025"
+  },
+  {
+    "date": "2025-05-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8e85c739-ceb4-4332-9299-5bc7b9221186",
+    "label": "Samedi 17 mai 2025"
+  },
+  {
+    "date": "2025-05-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/75b8e708-c401-4d10-8b38-b25bca025880",
+    "label": "Vendredi 16 mai 2025"
+  },
+  {
+    "date": "2025-05-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/29ee6804-c7d9-4d63-8160-752899aa9a32",
+    "label": "Jeudi 15 mai 2025"
+  },
+  {
+    "date": "2025-05-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8c59618f-e306-4d18-9ac2-07c3c94d09c9",
+    "label": "Mercredi 14 mai 2025"
+  },
+  {
+    "date": "2025-05-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4461938f-4f48-4e9c-aa56-9e1aa1ec7c64",
+    "label": "Mardi 13 mai 2025"
+  },
+  {
+    "date": "2025-05-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d4973e26-c40e-4351-ac12-7f588c16f9b3",
+    "label": "Lundi 12 mai 2025"
+  },
+  {
+    "date": "2025-05-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4ce5e7bb-be4d-4961-8dd7-46d7a08a0e83",
+    "label": "Dimanche 11 mai 2025"
+  },
+  {
+    "date": "2025-05-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/57391499-0d88-443c-b08d-8ee964154db9",
+    "label": "Samedi 10 mai 2025"
+  },
+  {
+    "date": "2025-05-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9c93c220-b82d-4840-9133-f104b2f5f649",
+    "label": "Vendredi 9 mai 2025"
+  },
+  {
+    "date": "2025-05-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/be9aea99-f52d-400f-9350-0d37b7fe7f8b",
+    "label": "Jeudi 8 mai 2025"
+  },
+  {
+    "date": "2025-05-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/01041a94-ae47-4535-9c1a-8572e45db2a1",
+    "label": "Mercredi 7 mai 2025"
+  },
+  {
+    "date": "2025-05-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e248f200-18d6-40b5-9837-f846018edd84",
+    "label": "Mardi 6 mai 2025"
+  },
+  {
+    "date": "2025-05-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3692e089-1557-4e1c-8dbc-b15fd184915a",
+    "label": "Lundi 5 mai 2025"
+  },
+  {
+    "date": "2025-05-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8a0c61f7-0e69-4c56-ade9-846c91c20daa",
+    "label": "Dimanche 4 mai 2025"
+  },
+  {
+    "date": "2025-05-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7cb448c8-fd89-46ba-8a52-3b4eedd004b0",
+    "label": "Samedi 3 mai 2025"
+  },
+  {
+    "date": "2025-05-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0c453ae9-644d-403b-8da8-4881bab127de",
+    "label": "Vendredi 2 mai 2025"
+  },
+  {
+    "date": "2025-04-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/eac239db-ad26-4d5f-a2e1-825b6b68f591",
+    "label": "Mercredi 30 avril 2025"
+  },
+  {
+    "date": "2025-04-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/152b2a4f-ea79-4839-be86-82be8d184d6d",
+    "label": "Mardi 29 avril 2025"
+  },
+  {
+    "date": "2025-04-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e332930e-a956-4d0d-a7b1-0b43b829e390",
+    "label": "Lundi 28 avril 2025"
+  },
+  {
+    "date": "2025-04-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ca1b859c-2818-4cd7-a6ba-b73790909560",
+    "label": "Dimanche 27 avril 2025"
+  },
+  {
+    "date": "2025-04-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/813b7888-2a0f-418c-b75c-eaf5fa55b547",
+    "label": "Samedi 26 avril 2025"
+  },
+  {
+    "date": "2025-04-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/20b53cee-947f-499b-9502-df4acff1089b",
+    "label": "Vendredi 25 avril 2025"
+  },
+  {
+    "date": "2025-04-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c61b1cbe-97fa-459d-89d7-55287882a725",
+    "label": "Jeudi 24 avril 2025"
+  },
+  {
+    "date": "2025-04-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f74af37d-a2e2-4a0a-ac59-dfbe85076d34",
+    "label": "Mercredi 23 avril 2025"
+  },
+  {
+    "date": "2025-04-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7cf54687-32be-4093-b14f-e59d11050ba4",
+    "label": "Mardi 22 avril 2025"
+  },
+  {
+    "date": "2025-04-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e764f942-8789-4959-a219-a77cad7aa115",
+    "label": "Lundi 21 avril 2025"
+  },
+  {
+    "date": "2025-04-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/419b5e7c-5b7e-44e9-ac54-7e76e4c59a76",
+    "label": "Dimanche 20 avril 2025"
+  },
+  {
+    "date": "2025-04-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4e61d89b-d7bf-4f29-a8b3-8943f9b55a4e",
+    "label": "Samedi 19 avril 2025"
+  },
+  {
+    "date": "2025-04-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9aa2585d-f3aa-410f-aefc-0a6e299c1965",
+    "label": "Vendredi 18 avril 2025"
+  },
+  {
+    "date": "2025-04-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/eacc3fd1-baa3-410e-83a3-21374478dcd1",
+    "label": "Jeudi 17 avril 2025"
+  },
+  {
+    "date": "2025-04-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fe332cca-5c01-4337-af59-5036673ba0be",
+    "label": "Mercredi 16 avril 2025"
+  },
+  {
+    "date": "2025-04-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a192a11e-ad67-4cf3-9152-a80d348a38e0",
+    "label": "Mardi 15 avril 2025"
+  },
+  {
+    "date": "2025-04-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/62be2055-98fe-4eb8-8bf1-24d276902e04",
+    "label": "Lundi 14 avril 2025"
+  },
+  {
+    "date": "2025-04-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5c098c0c-3111-474a-9ccd-6a8befd818e6",
+    "label": "Dimanche 13 avril 2025"
+  },
+  {
+    "date": "2025-04-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f21ab0e4-30d8-4a07-84a9-192d33299dc8",
+    "label": "Samedi 12 avril 2025"
+  },
+  {
+    "date": "2025-04-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2e4e369c-c48b-4a7a-99dd-a5f2e043511f",
+    "label": "Vendredi 11 avril 2025"
+  },
+  {
+    "date": "2025-04-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6d56c829-660c-4bc6-8161-8a1a4a85d4d5",
+    "label": "Jeudi 10 avril 2025"
+  },
+  {
+    "date": "2025-04-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2c30a25c-47b3-401d-ae08-40941d9bbb3d",
+    "label": "Mercredi 9 avril 2025"
+  },
+  {
+    "date": "2025-04-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5f566a74-fb3a-4dbd-af87-ab22c182b9e3",
+    "label": "Mardi 8 avril 2025"
+  },
+  {
+    "date": "2025-04-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1e006bab-f384-42bd-97a5-73b5d9b45476",
+    "label": "Lundi 7 avril 2025"
+  },
+  {
+    "date": "2025-04-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/99de36a5-fd12-42c5-9711-455b2293d820",
+    "label": "Dimanche 6 avril 2025"
+  },
+  {
+    "date": "2025-04-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6144dc8c-dfef-49ef-8521-67fd5fc82503",
+    "label": "Samedi 5 avril 2025"
+  },
+  {
+    "date": "2025-04-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/afcc37d9-38af-41a1-aca9-562f3361ec4f",
+    "label": "Vendredi 4 avril 2025"
+  },
+  {
+    "date": "2025-04-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c069d8ad-0a01-4e1f-978a-e35ff696dbfb",
+    "label": "Jeudi 3 avril 2025"
+  },
+  {
+    "date": "2025-04-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/713c7573-a572-4f14-afb3-6d101c83ccde",
+    "label": "Mercredi 2 avril 2025"
+  },
+  {
+    "date": "2025-04-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7c9e39d8-229e-47a7-a6c0-2d2bf1b0875d",
+    "label": "Mardi 1 avril 2025"
+  },
+  {
+    "date": "2025-03-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/50e787b8-e7fb-44e9-9fd6-cd97c24f7dca",
+    "label": "Lundi 31 mars 2025"
+  },
+  {
+    "date": "2025-03-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/338a0164-087e-4709-af20-f8879169c4ac",
+    "label": "Dimanche 30 mars 2025"
+  },
+  {
+    "date": "2025-03-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/978a7e47-0fd9-411e-a27c-1d0966629a3e",
+    "label": "Samedi 29 mars 2025"
+  },
+  {
+    "date": "2025-03-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/01f4a386-5ca8-448d-8326-431f3337a15f",
+    "label": "Vendredi 28 mars 2025"
+  },
+  {
+    "date": "2025-03-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/73c9a24f-e22e-4168-9e65-21d350d4edf5",
+    "label": "Jeudi 27 mars 2025"
+  },
+  {
+    "date": "2025-03-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/361b4e1e-2851-4652-a763-94722936d63f",
+    "label": "Mercredi 26 mars 2025"
+  },
+  {
+    "date": "2025-03-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f0e41144-0033-4cb9-81a7-3ac1e0217ff0",
+    "label": "Mardi 25 mars 2025"
+  },
+  {
+    "date": "2025-03-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cdbda44b-7b89-4da8-9439-ee01450a03e2",
+    "label": "Lundi 24 mars 2025"
+  },
+  {
+    "date": "2025-03-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/88c3d652-9ffd-41d6-a16a-01f24e535f69",
+    "label": "Dimanche 23 mars 2025"
+  },
+  {
+    "date": "2025-03-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e3461888-ecd9-48a9-9544-33133b9b3b68",
+    "label": "Samedi 22 mars 2025"
+  },
+  {
+    "date": "2025-03-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/628bd62a-761d-45b1-8992-711cdf4d5095",
+    "label": "Vendredi 21 mars 2025"
+  },
+  {
+    "date": "2025-03-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8b3f507e-91b4-4af2-838a-d9d6a68c0422",
+    "label": "Jeudi 20 mars 2025"
+  },
+  {
+    "date": "2025-03-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3e57c01a-732a-4b27-9a13-568550feffc0",
+    "label": "Mercredi 19 mars 2025"
+  },
+  {
+    "date": "2025-03-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f89cb5d8-0c3c-4474-928c-b1cbfb0a1894",
+    "label": "Mardi 18 mars 2025"
+  },
+  {
+    "date": "2025-03-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/38a01a4f-ce66-4963-aebe-b35d99c45e8d",
+    "label": "Lundi 17 mars 2025"
+  },
+  {
+    "date": "2025-03-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/def1e481-64fa-4945-8348-cc9c8aac7073",
+    "label": "Dimanche 16 mars 2025"
+  },
+  {
+    "date": "2025-03-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/42ff65d7-1980-4c9a-a117-0e7b239d2807",
+    "label": "Samedi 15 mars 2025"
+  },
+  {
+    "date": "2025-03-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f1d35ce0-d084-4a11-8a1b-60547a6bec1b",
+    "label": "Vendredi 14 mars 2025"
+  },
+  {
+    "date": "2025-03-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b9a6aaf6-1279-4de9-b29d-0f773318b729",
+    "label": "Jeudi 13 mars 2025"
+  },
+  {
+    "date": "2025-03-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7c3af5b9-8a7f-4ca6-bef8-cc5825b8f3df",
+    "label": "Mercredi 12 mars 2025"
+  },
+  {
+    "date": "2025-03-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/46425c35-bad8-4c50-bcd3-bc70406935e2",
+    "label": "Mardi 11 mars 2025"
+  },
+  {
+    "date": "2025-03-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7ec2bf70-6742-4272-8941-3bded18ca59c",
+    "label": "Lundi 10 mars 2025"
+  },
+  {
+    "date": "2025-03-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/280c3b71-6bdb-4c0b-96e0-09bacb014404",
+    "label": "Dimanche 9 mars 2025"
+  },
+  {
+    "date": "2025-03-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2e96b618-6b5b-4c15-80ef-3e173d8b8a82",
+    "label": "Samedi 8 mars 2025"
+  },
+  {
+    "date": "2025-03-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b3daaf93-e891-49e4-bd88-27c7e4ede564",
+    "label": "Vendredi 7 mars 2025"
+  },
+  {
+    "date": "2025-03-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/05f6e818-1df9-4ba1-8486-ef115823a9b1",
+    "label": "Jeudi 6 mars 2025"
+  },
+  {
+    "date": "2025-03-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ebc0897c-1941-4ae9-87ff-3800b30a3792",
+    "label": "Mercredi 5 mars 2025"
+  },
+  {
+    "date": "2025-03-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ddd70629-f0d7-456d-a9f2-35b27222f422",
+    "label": "Mardi 4 mars 2025"
+  },
+  {
+    "date": "2025-03-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/00afb5f7-24a7-4db5-b7ea-68f47721198a",
+    "label": "Lundi 3 mars 2025"
+  },
+  {
+    "date": "2025-03-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/58e40535-15f3-4315-ad4a-8f37c158c498",
+    "label": "Dimanche 2 mars 2025"
+  },
+  {
+    "date": "2025-03-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/036c3a23-77a6-4aca-a379-0aa4cced864a",
+    "label": "Samedi 1 mars 2025"
+  },
+  {
+    "date": "2025-02-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f3667408-f542-4183-bfde-863b5268e345",
+    "label": "Vendredi 28 février 2025"
+  },
+  {
+    "date": "2025-02-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1f093f2c-6a8d-4ede-861f-a5a0e2d6badc",
+    "label": "Jeudi 27 février 2025"
+  },
+  {
+    "date": "2025-02-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4605c889-bf6f-4654-bbe9-cff6e09067a4",
+    "label": "Mercredi 26 février 2025"
+  },
+  {
+    "date": "2025-02-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c7eb2a94-e085-44b0-95e1-7859d3c866f7",
+    "label": "Mardi 25 février 2025"
+  },
+  {
+    "date": "2025-02-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ccead590-3f29-43bd-aaa4-133b14b6d7fd",
+    "label": "Lundi 24 février 2025"
+  },
+  {
+    "date": "2025-02-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/97408c68-3ddc-4793-a83a-9a816e2fb805",
+    "label": "Dimanche 23 février 2025"
+  },
+  {
+    "date": "2025-02-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/cb2b061b-1152-45b3-a4d4-583f6b99b722",
+    "label": "Samedi 22 février 2025"
+  },
+  {
+    "date": "2025-02-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d4362e3c-341d-4288-99bc-964ec14d71f9",
+    "label": "Vendredi 21 février 2025"
+  },
+  {
+    "date": "2025-02-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b2e787c3-2ef0-4e29-b066-449b38a5d818",
+    "label": "Jeudi 20 février 2025"
+  },
+  {
+    "date": "2025-02-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/534a7f5d-6f6c-409f-aa9d-bcd5889aae2a",
+    "label": "Mercredi 19 février 2025"
+  },
+  {
+    "date": "2025-02-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ad36e32e-4e7c-4673-8f77-0c169ab4cc46",
+    "label": "Mardi 18 février 2025"
+  },
+  {
+    "date": "2025-02-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d62768c7-94d5-44d1-95a7-73c0a6e1ffa2",
+    "label": "Lundi 17 février 2025"
+  },
+  {
+    "date": "2025-02-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/385d0f54-a26f-41ae-8100-6452eab57ef6",
+    "label": "Dimanche 16 février 2025"
+  },
+  {
+    "date": "2025-02-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/286a7168-4f17-4566-97cb-c642160d7d33",
+    "label": "Samedi 15 février 2025"
+  },
+  {
+    "date": "2025-02-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9f42dc2b-70c5-4c78-a135-ecbbcd7843bd",
+    "label": "Vendredi 14 février 2025"
+  },
+  {
+    "date": "2025-02-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8528b997-02c5-432e-abab-fa0e5cff94bc",
+    "label": "Jeudi 13 février 2025"
+  },
+  {
+    "date": "2025-02-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/476f2bcd-6e72-46bf-8fb7-050fca94dd6b",
+    "label": "Mercredi 12 février 2025"
+  },
+  {
+    "date": "2025-02-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f0e75688-bd62-4c44-b068-fc1dcee39904",
+    "label": "Mardi 11 février 2025"
+  },
+  {
+    "date": "2025-02-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2e30b313-c19b-4a06-ab1a-39324cd33f17",
+    "label": "Lundi 10 février 2025"
+  },
+  {
+    "date": "2025-02-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1019c6d1-a88f-4988-b01c-17733564709b",
+    "label": "Dimanche 9 février 2025"
+  },
+  {
+    "date": "2025-02-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3612c9da-ed46-433b-bbe6-de5b9630914a",
+    "label": "Samedi 8 février 2025"
+  },
+  {
+    "date": "2025-02-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e5cec031-c82f-4c0d-86aa-0f00e81a027c",
+    "label": "Vendredi 7 février 2025"
+  },
+  {
+    "date": "2025-02-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b1d619a7-b26e-4ae4-b595-4aad60ec6775",
+    "label": "Jeudi 6 février 2025"
+  },
+  {
+    "date": "2025-02-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4498cb88-1fa2-4e22-9a59-b070037c0b37",
+    "label": "Mercredi 5 février 2025"
+  },
+  {
+    "date": "2025-02-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/438f0c97-0f40-4c99-bb74-5867d43dc4ac",
+    "label": "Mardi 4 février 2025"
+  },
+  {
+    "date": "2025-02-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/889ceba5-4796-44e6-b170-8701ab65cb5e",
+    "label": "Lundi 3 février 2025"
+  },
+  {
+    "date": "2025-02-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/45e40dcb-4690-43da-9af8-8a90bcd2c501",
+    "label": "Dimanche 2 février 2025"
+  },
+  {
+    "date": "2025-02-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5a6b6d97-0949-409c-8415-c7e213b76d72",
+    "label": "Samedi 1 février 2025"
+  },
+  {
+    "date": "2025-01-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a70b5c3d-2480-4e45-8ca2-d8aace873868",
+    "label": "Vendredi 31 janvier 2025"
+  },
+  {
+    "date": "2025-01-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/56a4f9b1-43fc-44ed-92b8-c364e2592b22",
+    "label": "Jeudi 30 janvier 2025"
+  },
+  {
+    "date": "2025-01-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2a605e84-05aa-45d1-9a20-8d21b0e65b33",
+    "label": "Mercredi 29 janvier 2025"
+  },
+  {
+    "date": "2025-01-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/d89a1e17-7b5c-4ab4-86e5-ce39462fab40",
+    "label": "Mardi 28 janvier 2025"
+  },
+  {
+    "date": "2025-01-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/43b085d3-a46a-49ba-bbb5-1b02c91e9332",
+    "label": "Lundi 27 janvier 2025"
+  },
+  {
+    "date": "2025-01-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4bf25a01-1aef-41cd-b43e-845127ef3814",
+    "label": "Dimanche 26 janvier 2025"
+  },
+  {
+    "date": "2025-01-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ec644a21-3ec3-49da-8b30-1846d9aa05cc",
+    "label": "Samedi 25 janvier 2025"
+  },
+  {
+    "date": "2025-01-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/eb8742e0-cc00-4e5e-84fb-431bdd6106ea",
+    "label": "Vendredi 24 janvier 2025"
+  },
+  {
+    "date": "2025-01-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2b158975-40b8-4a23-9bf3-6e84090c1980",
+    "label": "Jeudi 23 janvier 2025"
+  },
+  {
+    "date": "2025-01-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c08ecf0e-e719-4ffd-94a0-4d4eb30a5d74",
+    "label": "Mercredi 22 janvier 2025"
+  },
+  {
+    "date": "2025-01-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/134e04ee-580f-4f82-b45d-5d360e79e7a0",
+    "label": "Mardi 21 janvier 2025"
+  },
+  {
+    "date": "2025-01-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/86748a6e-c3e1-4c66-bf21-bd743313f020",
+    "label": "Lundi 20 janvier 2025"
+  },
+  {
+    "date": "2025-01-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/017154b7-c39d-48bf-bf17-61502ce752b8",
+    "label": "Dimanche 19 janvier 2025"
+  },
+  {
+    "date": "2025-01-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1186a30e-8fd3-4817-8c1c-eaba9d525ead",
+    "label": "Samedi 18 janvier 2025"
+  },
+  {
+    "date": "2025-01-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7e23af7d-24fd-48a8-9715-bd9fcc61ebd5",
+    "label": "Vendredi 17 janvier 2025"
+  },
+  {
+    "date": "2025-01-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8dadc46e-91bc-4e8f-8580-04337c1b414c",
+    "label": "Jeudi 16 janvier 2025"
+  },
+  {
+    "date": "2025-01-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/4613cd35-893c-455d-b7be-2d45731eff7f",
+    "label": "Mercredi 15 janvier 2025"
+  },
+  {
+    "date": "2025-01-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/17ff2777-f620-417c-a0d9-d225ea30ae2e",
+    "label": "Mardi 14 janvier 2025"
+  },
+  {
+    "date": "2025-01-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/26f3a5f4-c7ec-4a70-9b77-06911eba6c11",
+    "label": "Lundi 13 janvier 2025"
+  },
+  {
+    "date": "2025-01-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/872e259e-9eb4-452c-aa70-2d6f5f9bacb1",
+    "label": "Dimanche 12 janvier 2025"
+  },
+  {
+    "date": "2025-01-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/398c7a4d-64c7-48f3-9e9c-0e3236f32b0d",
+    "label": "Samedi 11 janvier 2025"
+  },
+  {
+    "date": "2025-01-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c1153faf-347b-4168-8cdd-bc6d0af2cf9f",
+    "label": "Vendredi 10 janvier 2025"
+  },
+  {
+    "date": "2025-01-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f7fdba7a-205d-440d-95ba-9af77a8f27df",
+    "label": "Jeudi 9 janvier 2025"
+  },
+  {
+    "date": "2025-01-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2e3502be-d2d4-4496-b235-8526a9c3e5f7",
+    "label": "Mercredi 8 janvier 2025"
+  },
+  {
+    "date": "2025-01-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5beaa8c8-57f3-4d30-b578-f463bad3d2f8",
+    "label": "Mardi 7 janvier 2025"
+  },
+  {
+    "date": "2025-01-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8ecdf0cd-c0cb-4eeb-b633-b7450deec6ea",
+    "label": "Lundi 6 janvier 2025"
+  },
+  {
+    "date": "2025-01-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3a884eea-72d3-4181-85aa-963effd31278",
+    "label": "Dimanche 5 janvier 2025"
+  },
+  {
+    "date": "2025-01-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2a501778-3f2b-410d-bda6-c51c217afa33",
+    "label": "Samedi 4 janvier 2025"
+  },
+  {
+    "date": "2025-01-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/1781536a-31fb-4cd1-8af4-709b85b9327b",
+    "label": "Vendredi 3 janvier 2025"
+  },
+  {
+    "date": "2025-01-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/eefad240-dcc3-4a43-b386-5b34121b3078",
+    "label": "Jeudi 2 janvier 2025"
+  },
+  {
+    "date": "2025-01-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/bebe2156-db8e-4297-9f00-e647abac9401",
+    "label": "Mercredi 1 janvier 2025"
+  },
+  {
+    "date": "2024-12-31",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2c8934df-43f0-490f-a286-60a041bd226d",
+    "label": "Mardi 31 décembre 2024"
+  },
+  {
+    "date": "2024-12-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/8553170f-b359-4ce9-9b17-d128fd0ff660",
+    "label": "Lundi 30 décembre 2024"
+  },
+  {
+    "date": "2024-12-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0f096a28-36d6-4fb2-b1c9-dd52ca69f214",
+    "label": "Dimanche 29 décembre 2024"
+  },
+  {
+    "date": "2024-12-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e9e26259-2b49-4d82-a291-98fec1391ec9",
+    "label": "Samedi 28 décembre 2024"
+  },
+  {
+    "date": "2024-12-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/651c925e-269f-450a-b9f2-7bc5dd5326e5",
+    "label": "Vendredi 27 décembre 2024"
+  },
+  {
+    "date": "2024-12-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ae7c9ef6-87cc-48f2-88eb-35b301bcc5f9",
+    "label": "Jeudi 26 décembre 2024"
+  },
+  {
+    "date": "2024-12-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e53bca5b-9373-4bf1-8873-ea4bcac80b1a",
+    "label": "Mercredi 25 décembre 2024"
+  },
+  {
+    "date": "2024-12-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/99205e1a-5f78-4242-9721-1ad2dbbd7cd7",
+    "label": "Mardi 24 décembre 2024"
+  },
+  {
+    "date": "2024-12-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/169d9cb1-0163-46db-ae28-8ba39116f9ee",
+    "label": "Lundi 23 décembre 2024"
+  },
+  {
+    "date": "2024-12-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/26342443-6556-4356-b70a-a0e9583c5c1a",
+    "label": "Dimanche 22 décembre 2024"
+  },
+  {
+    "date": "2024-12-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7492f9b1-e783-4e44-8aa6-e642535ea8d7",
+    "label": "Samedi 21 décembre 2024"
+  },
+  {
+    "date": "2024-12-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/dce6c1c1-1c2b-4801-9478-b364bc62e9a2",
+    "label": "Vendredi 20 décembre 2024"
+  },
+  {
+    "date": "2024-12-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3527ce01-c8ae-4ee5-be93-1fe909b3ea05",
+    "label": "Jeudi 19 décembre 2024"
+  },
+  {
+    "date": "2024-12-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/479b0f91-0c75-4df2-80e5-925da339535a",
+    "label": "Mercredi 18 décembre 2024"
+  },
+  {
+    "date": "2024-12-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/57a7bf44-cbca-40ae-af7e-060bcd67792e",
+    "label": "Mardi 17 décembre 2024"
+  },
+  {
+    "date": "2024-12-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3e895e37-b7f0-4a51-afe8-bfb0ddef46c7",
+    "label": "Lundi 16 décembre 2024"
+  },
+  {
+    "date": "2024-12-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6bd5a5ef-7991-49bc-83d9-bc7617531e85",
+    "label": "Dimanche 15 décembre 2024"
+  },
+  {
+    "date": "2024-12-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7b2c3a94-b8a0-4f8a-86ea-b40aec92dbe4",
+    "label": "Samedi 14 décembre 2024"
+  },
+  {
+    "date": "2024-12-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f3df0cb2-3ffc-4df3-b41a-c4fa4919d499",
+    "label": "Vendredi 13 décembre 2024"
+  },
+  {
+    "date": "2024-12-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e098f517-81d5-4830-b724-d054cd01a093",
+    "label": "Jeudi 12 décembre 2024"
+  },
+  {
+    "date": "2024-12-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e61ed08c-e6e0-4027-bb21-803fb65ff9ac",
+    "label": "Mercredi 11 décembre 2024"
+  },
+  {
+    "date": "2024-12-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/660bb831-ff8e-4157-ab59-6f8418400859",
+    "label": "Mardi 10 décembre 2024"
+  },
+  {
+    "date": "2024-12-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/3d8c7cc4-59f2-40e6-9a5d-738f5c4d9e15",
+    "label": "Lundi 9 décembre 2024"
+  },
+  {
+    "date": "2024-12-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/b554467d-7466-4fac-95b6-e81230710952",
+    "label": "Dimanche 8 décembre 2024"
+  },
+  {
+    "date": "2024-12-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/001ddce1-9f9d-4daf-9498-acb42ec6085b",
+    "label": "Samedi 7 décembre 2024"
+  },
+  {
+    "date": "2024-12-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/611310fb-2ac9-497c-8c2b-6969b4ef0538",
+    "label": "Vendredi 6 décembre 2024"
+  },
+  {
+    "date": "2024-12-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7e3673bb-2a82-4c69-8835-de46890eede8",
+    "label": "Jeudi 5 décembre 2024"
+  },
+  {
+    "date": "2024-12-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e40ec6f9-02de-4250-bcea-c2b3b170702c",
+    "label": "Mercredi 4 décembre 2024"
+  },
+  {
+    "date": "2024-12-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/abf86df9-d578-42ea-b076-2c56500aa973",
+    "label": "Mardi 3 décembre 2024"
+  },
+  {
+    "date": "2024-12-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ada9f479-af15-4821-bb2e-5130cb1332cb",
+    "label": "Lundi 2 décembre 2024"
+  },
+  {
+    "date": "2024-12-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2b67e57e-b134-4a52-b3fa-2b945c11fedd",
+    "label": "Dimanche 1 décembre 2024"
+  },
+  {
+    "date": "2024-11-30",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/f56e56be-dc7d-445f-998f-86b304b690a0",
+    "label": "Samedi 30 novembre 2024"
+  },
+  {
+    "date": "2024-11-29",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e46dba45-f60d-4d77-b71b-6a576c73791a",
+    "label": "Vendredi 29 novembre 2024"
+  },
+  {
+    "date": "2024-11-28",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7b778dad-3a8a-495e-b155-09f86c915bd5",
+    "label": "Jeudi 28 novembre 2024"
+  },
+  {
+    "date": "2024-11-27",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/6963712f-814c-4735-b44a-fd1393691ea0",
+    "label": "Mercredi 27 novembre 2024"
+  },
+  {
+    "date": "2024-11-26",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/ccfa22e2-f810-40a2-ae06-e1ebd5bef2fb",
+    "label": "Mardi 26 novembre 2024"
+  },
+  {
+    "date": "2024-11-25",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c7368ded-0dd5-42b5-aedc-d806a559cb9c",
+    "label": "Lundi 25 novembre 2024"
+  },
+  {
+    "date": "2024-11-24",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/964e27d3-6780-4066-a2ac-a54c5d9895ee",
+    "label": "Dimanche 24 novembre 2024"
+  },
+  {
+    "date": "2024-11-23",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/25febd94-8d74-4b4a-9fac-304e91767a62",
+    "label": "Samedi 23 novembre 2024"
+  },
+  {
+    "date": "2024-11-22",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/808a688c-9456-4c70-a2c1-5d4409a83db7",
+    "label": "Vendredi 22 novembre 2024"
+  },
+  {
+    "date": "2024-11-21",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/15226862-eb34-4452-9392-e2cc0f23801a",
+    "label": "Jeudi 21 novembre 2024"
+  },
+  {
+    "date": "2024-11-20",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/2f41323c-f3e8-4e4c-9c36-38d0b40ac0c0",
+    "label": "Mercredi 20 novembre 2024"
+  },
+  {
+    "date": "2024-11-19",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/5900b375-833c-4428-8ada-290831321e0f",
+    "label": "Mardi 19 novembre 2024"
+  },
+  {
+    "date": "2024-11-18",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/378d648d-8ca8-48ad-bfcc-b21f41da9d16",
+    "label": "Lundi 18 novembre 2024"
+  },
+  {
+    "date": "2024-11-17",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/23b750c7-24c4-4e61-a1b1-2b22fd63a71e",
+    "label": "Dimanche 17 novembre 2024"
+  },
+  {
+    "date": "2024-11-16",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/9b8a5c4f-d885-4254-bb8b-bbccbcd7bdfa",
+    "label": "Samedi 16 novembre 2024"
+  },
+  {
+    "date": "2024-11-15",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/449a3251-b20c-4da9-a5bf-e42c65fead73",
+    "label": "Vendredi 15 novembre 2024"
+  },
+  {
+    "date": "2024-11-14",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/c7c88d9d-ec3c-4503-9196-45495ab40811",
+    "label": "Jeudi 14 novembre 2024"
+  },
+  {
+    "date": "2024-11-13",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/326cc3ae-9977-4773-82b9-a7f6ad357e7a",
+    "label": "Mercredi 13 novembre 2024"
+  },
+  {
+    "date": "2024-11-12",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/7e5a7d02-e0d9-42e3-a00d-665283dbb4f8",
+    "label": "Mardi 12 novembre 2024"
+  },
+  {
+    "date": "2024-11-11",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/83285fe5-ae66-47ab-940e-434a0bc8c750",
+    "label": "Lundi 11 novembre 2024"
+  },
+  {
+    "date": "2024-11-10",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0093f724-8a5f-406d-bd41-f4d000f11037",
+    "label": "Dimanche 10 novembre 2024"
+  },
+  {
+    "date": "2024-11-09",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a59d936e-4395-406c-ae04-857ac2087a0b",
+    "label": "Samedi 9 novembre 2024"
+  },
+  {
+    "date": "2024-11-08",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/e30cec1d-37f7-4e73-9fcc-60699588dabc",
+    "label": "Vendredi 8 novembre 2024"
+  },
+  {
+    "date": "2024-11-07",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/fb189030-a5f7-4dd2-bc66-f02dc8cc5160",
+    "label": "Jeudi 7 novembre 2024"
+  },
+  {
+    "date": "2024-11-06",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/25e41b97-0e84-4ab4-ac5e-bba4ba0e90bc",
+    "label": "Mercredi 6 novembre 2024"
+  },
+  {
+    "date": "2024-11-05",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/0bdb2f41-9197-4556-9203-6956b8d2b104",
+    "label": "Mardi 5 novembre 2024"
+  },
+  {
+    "date": "2024-11-04",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/aa2b1455-b136-4b96-9358-c1b62462ad23",
+    "label": "Lundi 4 novembre 2024"
+  },
+  {
+    "date": "2024-11-03",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/38370d7c-8b08-4261-8439-0dc17eaf9461",
+    "label": "Dimanche 3 novembre 2024"
+  },
+  {
+    "date": "2024-11-02",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a30d6170-3bee-430d-8056-8c20fd8c7b71",
+    "label": "Samedi 2 novembre 2024"
+  },
+  {
+    "date": "2024-11-01",
+    "url": "https://kiosque.paris-turf.com/reader/848a2f88-27a8-4f5f-a659-58feabd86411/a2beedc6-6cf2-4fbe-b446-14db3a46405f",
+    "label": "Vendredi 1 novembre 2024"
   }
 ]
