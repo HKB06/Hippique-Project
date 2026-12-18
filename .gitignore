@@ -2,6 +2,10 @@
 .env
 .streamlit/secrets.toml
 
+# Jeton + config d'envoi vers le serveur partenaire (NE JAMAIS committer)
+paristurf_send.json
+paristurf_token.txt
+
 # Python
 __pycache__/
 *.py[cod]
