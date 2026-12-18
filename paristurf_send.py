@@ -52,7 +52,8 @@ TOKEN_FILE = ROOT / "paristurf_token.txt"
 def _load_config_file() -> dict:
     if CONFIG_FILE.exists():
         try:
-            return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+            # utf-8-sig : tolere un eventuel BOM (fichier cree sous Windows/PowerShell)
+            return json.loads(CONFIG_FILE.read_text(encoding="utf-8-sig"))
         except Exception as exc:  # noqa: BLE001
             print(f"[warn] {CONFIG_FILE.name} illisible : {exc}", file=sys.stderr)
     return {}
@@ -72,7 +73,7 @@ def resolve_token(arg_token: str | None, cfg: dict) -> str | None:
     if cfg.get("token"):
         return str(cfg["token"]).strip()
     if TOKEN_FILE.exists():
-        return TOKEN_FILE.read_text(encoding="utf-8").strip()
+        return TOKEN_FILE.read_text(encoding="utf-8-sig").strip()
     return None
 
 
